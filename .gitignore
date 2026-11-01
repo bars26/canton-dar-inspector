@@ -1,0 +1,6 @@
+node_modules/
+dist/
+/samples/
+.claude/
+.vercel/
+.DS_Store

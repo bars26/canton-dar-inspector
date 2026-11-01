@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canton DAR Inspector</title>
+    <meta name="description" content="Drop a Canton / Daml .dar package and see what is inside: package IDs (re-hashed and verified), templates, choices, interfaces and token-standard usage. Runs fully in your browser." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23146ef5'/><path d='M9 10h9a6 6 0 0 1 0 12H9z' fill='none' stroke='white' stroke-width='3'/></svg>" />
+    <script>
+      try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+    </script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <h1>Canton DAR Inspector</h1>
+          <p class="tag">See what a Daml package does before you vet it.</p>
+        </div>
+      </div>
+      <button id="theme" class="ghost" type="button" aria-label="Toggle dark mode">◐</button>
+    </header>
+
+    <main>
+      <nav class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab-inspect" aria-selected="true" data-mode="inspect">Inspect</button>
+        <button type="button" role="tab" id="tab-compare" aria-selected="false" data-mode="compare">Compare two versions</button>
+      </nav>
+
+      <section id="compare" class="compare" hidden>
+        <div class="slots">
+          <div class="slot drop" data-slot="a" tabindex="0" role="button" aria-label="Choose the old .dar">
+            <input type="file" accept=".dar,.dalf" hidden />
+            <p class="eyebrow">A · old version</p>
+            <p class="slot-name">Drop or choose a <code>.dar</code></p>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="slot drop" data-slot="b" tabindex="0" role="button" aria-label="Choose the new .dar">
+            <input type="file" accept=".dar,.dalf" hidden />
+            <p class="eyebrow">B · new version</p>
+            <p class="slot-name">Drop or choose a <code>.dar</code></p>
+          </div>
+        </div>
+        <div class="samples">
+          <span class="muted">Try a sample:</span>
+          <button type="button" class="chip" data-pair="splice-amulet-0.1.5.dar,splice-amulet-0.1.6.dar">splice-amulet 0.1.5 → 0.1.6</button>
+          <button type="button" class="chip" data-pair="splice-amulet-0.1.6.dar,splice-amulet-0.1.5.dar">…and backwards (a downgrade)</button>
+        </div>
+      </section>
+
+      <section id="drop" class="drop" tabindex="0" role="button" aria-label="Choose a .dar file">
+        <input id="file" type="file" accept=".dar,.dalf" hidden />
+        <p class="drop-title">Drop a <code>.dar</code> or <code>.dalf</code> file here</p>
+        <p class="muted">or click to choose one. The file never leaves your browser.</p>
+        <div class="samples">
+          <span class="muted">Try a sample:</span>
+          <button type="button" class="chip" data-sample="splice-api-token-holding-v1-1.0.0.dar">Token Standard Holding API</button>
+          <button type="button" class="chip" data-sample="splice-test-token-v2-1.0.2.dar">Splice test token v2</button>
+        </div>
+      </section>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="out"></div>
+    </main>
+
+    <footer>
+      <p>
+        Open source · decodes Daml-LF 2.x with the official
+        <a href="https://github.com/digital-asset/canton/tree/main/community/daml-lf/archive/src/main/protobuf/com/digitalasset/daml/lf/archive" target="_blank" rel="noopener">Apache-2.0 schema</a>.
+        Not affiliated with Digital Asset or the Canton Foundation.
+      </p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

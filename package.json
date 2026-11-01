@@ -1,0 +1,23 @@
+{
+  "name": "canton-dar-inspector",
+  "version": "0.1.0",
+  "description": "Drop a Canton/Daml .dar package and see what is inside. Runs fully in your browser.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "selftest": "node scripts/selftest.mjs",
+    "gen": "node scripts/gen-proto.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "protobufjs": "^8.8.1"
+  },
+  "devDependencies": {
+    "protobufjs-cli": "^2.7.1",
+    "vite": "^6.4.5"
+  }
+}

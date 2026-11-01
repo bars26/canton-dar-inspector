@@ -1,0 +1,10 @@
+Canton DAR Inspector
+Copyright 2026 the Canton DAR Inspector contributors
+
+This product includes the Daml-LF protobuf schema (proto/daml_lf.proto,
+proto/daml_lf1.proto, proto/daml_lf2.proto) from
+https://github.com/digital-asset/canton, Copyright (c) Digital Asset
+(Switzerland) GmbH and/or its affiliates, licensed under Apache-2.0.
+
+The sample DARs in public/samples come from
+https://github.com/canton-network/splice (Apache-2.0).
