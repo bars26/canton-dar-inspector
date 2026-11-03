@@ -23,12 +23,31 @@
     </header>
 
     <main>
+      <section class="intro" aria-label="About this tool">
+        <p class="lead">
+          On Canton, smart contracts ship as <b>Daml packages</b> (<code>.dar</code> files). A validator has to approve
+          (“vet”) a package before its contracts can run. Drop one here to check it is <b>genuine</b> and see <b>what it can do</b>.
+        </p>
+        <ul class="trust" aria-label="Privacy">
+          <li><span aria-hidden="true">✓</span> No wallet to connect</li>
+          <li><span aria-hidden="true">✓</span> Nothing is uploaded</li>
+          <li><span aria-hidden="true">✓</span> No token, no sign-up</li>
+        </ul>
+        <ol class="steps">
+          <li><b>Drop a <code>.dar</code></b> or try a sample below.</li>
+          <li><b>Check the badge.</b> Green means the file is intact; “official” means it matches a Canton Splice release.</li>
+          <li><b>Read the contents</b>, or switch to <i>Compare</i> to see what a new version changes.</li>
+        </ol>
+        <p class="small"><a href="#guide">New to Canton? What everything on this page means ↓</a></p>
+      </section>
+
       <nav class="tabs" role="tablist">
         <button type="button" role="tab" id="tab-inspect" aria-selected="true" data-mode="inspect">Inspect</button>
         <button type="button" role="tab" id="tab-compare" aria-selected="false" data-mode="compare">Compare two versions</button>
       </nav>
 
       <section id="compare" class="compare" hidden>
+        <p class="hint">Use this when a package gets a new version. <b>A</b> is what runs today, <b>B</b> is the update. You will see what was added, removed or changed, and whether the change could break existing contracts.</p>
         <div class="slots">
           <div class="slot drop" data-slot="a" tabindex="0" role="button" aria-label="Choose the old .dar">
             <input type="file" accept=".dar,.dalf" hidden />
@@ -62,6 +81,30 @@
 
       <div id="status" class="status" role="status" aria-live="polite"></div>
       <div id="out"></div>
+
+      <section id="guide" class="guide">
+        <h2>Who is this for?</h2>
+        <div class="who">
+          <div><h3>Validator operators</h3><p>Before you vet a package someone sent you, confirm it is the official file and has not been changed on the way.</p></div>
+          <div><h3>Token issuers</h3><p>Check that your token implements the Canton Token Standard (CIP-56) interfaces that wallets and explorers rely on.</p></div>
+          <div><h3>App developers</h3><p>Compare two versions of your package and catch changes that would break contracts already on the ledger.</p></div>
+        </div>
+
+        <h2>What the words mean</h2>
+        <dl class="glossary">
+          <div id="g-dar"><dt>.dar file (Daml package)</dt><dd>The bundle that holds a Canton app’s smart-contract code, plus the libraries it needs. Like an app installer for the ledger.</dd></div>
+          <div id="g-vet"><dt>Vetting</dt><dd>A validator’s approval of a package. Until it is vetted on your node, contracts from that package cannot run for your parties.</dd></div>
+          <div id="g-id"><dt>Package ID</dt><dd>A fingerprint (SHA-256 hash) of the package contents. Change one letter and the ID changes. It is the same ID your node shows when you vet, so the two should match.</dd></div>
+          <div id="g-integrity"><dt>Integrity verified</dt><dd>Every package inside the file was re-fingerprinted in your browser and matched the ID written in the file. A red badge means something was altered or corrupted: do not vet it.</dd></div>
+          <div id="g-official"><dt>Official / unrecognised</dt><dd>“Official” means the ID matches one of 283 packages published in the Canton Splice repository. “Unrecognised” is not automatically bad (most apps are not part of Splice), but a token interface from an unrecognised package can be a look-alike.</dd></div>
+          <div id="g-cip56"><dt>Token Standard (CIP-56)</dt><dd>The shared set of interfaces (Holding, Transfer, Allocation…) that makes a Canton token work in any compatible wallet.</dd></div>
+          <div id="g-template"><dt>Template</dt><dd>A type of contract the package can create, with its data fields. For example a token holding with an owner and an amount.</dd></div>
+          <div id="g-choice"><dt>Choice</dt><dd>An action someone can take on a contract, such as Transfer or Cancel. <i>Consuming</i> choices close the contract when used; <i>non-consuming</i> ones leave it open.</dd></div>
+          <div id="g-interface"><dt>Interface</dt><dd>A common shape that different templates can implement, so other apps can work with them without knowing the details.</dd></div>
+          <div id="g-upgrade"><dt>Upgrade check</dt><dd>Canton lets a package be upgraded while contracts stay live, but only if nothing is removed and new fields are optional. This page flags changes that usually break that rule. It is a quick structural check; the official tooling has the final say.</dd></div>
+        </dl>
+        <p class="muted small">This tool shows what a package contains. It does not judge whether the contract logic is safe; that still needs a code review.</p>
+      </section>
     </main>
 
     <footer>

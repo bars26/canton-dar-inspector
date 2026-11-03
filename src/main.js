@@ -73,6 +73,16 @@ function fail(msg) { status.className = "status error"; status.textContent = msg
 
 // ---------- rendering ----------
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+// Small "?" link to the glossary at the bottom of the page; the title doubles as a hover tooltip.
+const HELP = {
+  id: "Fingerprint (SHA-256) of the package. Your node shows the same ID when you vet it.",
+  integrity: "Every package in the file was re-fingerprinted in your browser and matched the ID written in the file.",
+  official: "Official = matches a package published in the Canton Splice repository.",
+  cip56: "The Canton Token Standard: shared interfaces that let any compatible wallet handle a token.",
+  template: "Templates are contract types; choices are the actions people can take on them.",
+  upgrade: "Flags changes that usually stop a package from being upgraded while contracts stay live.",
+};
+const help = (k) => `<a class="help" href="#g-${k === "template" ? "template" : k}" title="${esc(HELP[k])}" aria-label="What does this mean?">?</a>`;
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 const short = (id) => (id ? `${id.slice(0, 8)}…${id.slice(-4)}` : "—");
 const idChip = (id) => `<code class="id" title="${esc(id)}">${esc(short(id))}</code><button class="copy" data-copy="${esc(id)}" aria-label="Copy package ID">⧉</button>`;
@@ -110,17 +120,17 @@ function render(fileName, r) {
         <p class="eyebrow">${r.single ? "Daml-LF package" : "Main package"}</p>
         <h2>${esc(pkg?.name ?? fileName)} <span class="ver">${esc(pkg?.version ?? "")}</span></h2>
       </div>
-      <span class="badge ${allOk ? "ok" : "bad"}">${allOk ? "✓ Integrity verified" : "✗ Integrity problem"}</span>
+      <span class="badge ${allOk ? "ok" : "bad"}" title="${esc(HELP.integrity)}">${allOk ? "✓ Integrity verified" : "✗ Integrity problem"}</span>
     </div>
     <dl class="facts">
-      <div><dt>Package ID</dt><dd>${idChip(main.computedHash)}</dd></div>
+      <div><dt>Package ID ${help("id")}</dt><dd>${idChip(main.computedHash)}</dd></div>
       <div><dt>Daml-LF</dt><dd>${esc(main.lfVersion)}</dd></div>
       ${r.manifest["Sdk-Version"] ? `<div><dt>SDK</dt><dd>${esc(r.manifest["Sdk-Version"])}</dd></div>` : ""}
       <div><dt>Contents</dt><dd>${plural(templates.length, "template")} · ${plural(interfaces.length, "interface")} · ${plural(modules.length, "module")}</dd></div>
       <div><dt>Packages in file</dt><dd>${r.dalfs.length}</dd></div>
       ${pkg?.upgradesPackageId ? `<div><dt>Upgrades</dt><dd>${idChip(pkg.upgradesPackageId)}</dd></div>` : ""}
     </dl>
-    ${mainKnown ? `<p class="note ok-note">This package ID matches the official Splice release <b>${esc(mainKnown)}</b> from <a href="https://github.com/canton-network/splice/tree/main/daml/dars" target="_blank" rel="noopener">canton-network/splice</a>.</p>` : ""}
+    ${mainKnown ? `<p class="note ok-note">This package ID matches the official Splice release <b>${esc(mainKnown)}</b> from <a href="https://github.com/canton-network/splice/tree/main/daml/dars" target="_blank" rel="noopener">canton-network/splice</a>, so it is the unmodified file. ${help("official")}</p>` : ""}
     ${main.error ? `<p class="note warn-note">${esc(main.error)}</p>` : ""}
   </section>`);
 
@@ -134,7 +144,7 @@ function render(fileName, r) {
   for (const p of r.unlistedDalfs) problems.push(`<li>In the archive but not listed in MANIFEST.MF: <code>${esc(p)}</code></li>`);
   html.push(`
   <section class="card">
-    <h3>Integrity</h3>
+    <h3>Integrity ${help("integrity")}</h3>
     <p>${verified} of ${r.dalfs.length} package${r.dalfs.length === 1 ? "" : "s"} re-hashed in your browser (SHA-256 of the payload) and matched ${r.single ? "the hash stored in the archive" : "both the stored hash and the file name"}.</p>
     ${problems.length ? `<ul class="problems">${problems.join("")}</ul>` : ""}
     <p class="muted small">The package ID a participant shows when you vet or upload this file is the same SHA-256. Compare it with the ID you expect before you vet.</p>
@@ -149,13 +159,13 @@ function render(fileName, r) {
     const rows = usages.map(({ t, ref, std }) => {
       const lab = ref.pkg ? labelFor(ref.pkg, byId) : { text: "this package", known: !!mainKnown };
       const src = lab.known
-        ? `<span class="badge ok sm">official</span> ${esc(lab.text)}`
-        : `<span class="badge bad sm">unrecognised</span> ${esc(lab.text ?? "unknown package")} ${ref.pkg ? idChip(ref.pkg) : ""}`;
+        ? `<span class="badge ok sm" title="${esc(HELP.official)}">official</span> ${esc(lab.text)}`
+        : `<span class="badge bad sm" title="Not one of the official Splice API packages. Check this ID before relying on it.">unrecognised</span> ${esc(lab.text ?? "unknown package")} ${ref.pkg ? idChip(ref.pkg) : ""}`;
       return `<tr><td><b>${esc(t.name)}</b><br><code class="muted mod">${esc(t.module)}</code></td><td>${esc(std)}.${esc(ref.name)}</td><td class="pkgcol">${src}</td></tr>`;
     });
     html.push(`
     <section class="card">
-      <h3>Token Standard (CIP-56) usage</h3>
+      <h3>Token Standard (CIP-56) usage ${help("cip56")}</h3>
       ${usages.length ? `
       <p>These templates implement Splice token-standard interfaces. Wallets and explorers treat them as tokens through these interfaces.</p>
       <div class="scroll"><table><thead><tr><th>Template</th><th>Implements</th><th>Interface package</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>
@@ -169,7 +179,7 @@ function render(fileName, r) {
     html.push(`
     <section class="card">
       <div class="contents-head">
-        <h3>Contents</h3>
+        <h3>Contents ${help("template")}</h3>
         <input id="q" type="search" placeholder="Filter templates, choices, fields…" aria-label="Filter contents" />
       </div>
       <div id="mods">${modules.filter((m) => m.templates.length || m.interfaces.length || m.dataTypes.length).map((m) => renderModule(m, byId)).join("")}</div>
@@ -373,7 +383,7 @@ function renderDiff(d, ra, rb) {
   if (!d.identical) {
     const risks = d.upgradeRisks;
     html.push(`<section class="card">
-      <h3>Upgrade check</h3>
+      <h3>Upgrade check ${help("upgrade")}</h3>
       ${risks.length
         ? `<p><span class="badge bad">✗ ${plural(risks.length, "change")} that smart contract upgrades normally reject</span></p><ul class="problems">${risks.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>`
         : `<p><span class="badge ok">✓ No upgrade-breaking changes found</span></p><p>Nothing was removed, no field or choice changed type, and new template and record fields are <code>Optional</code> and added at the end.</p>`}

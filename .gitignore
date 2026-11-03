@@ -4,3 +4,4 @@ dist/
 .claude/
 .vercel/
 .DS_Store
+.vercel
