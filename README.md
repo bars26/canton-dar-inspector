@@ -1,5 +1,7 @@
 # Canton DAR Inspector
 
+[![Listed on Canton Developer Hub](https://img.shields.io/badge/listed%20on-Canton%20Developer%20Hub-4F46E5)](https://dev-hub.canton.foundation)
+
 Drop a Canton / Daml `.dar` (or `.dalf`) file and see what it contains before you vet or upload it. Everything runs in your browser; the file is never uploaded.
 
 ## What it shows
