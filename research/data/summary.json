@@ -1,0 +1,834 @@
+{
+ "splice-amulet": {
+  "versions": 26,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.25",
+   "date": "2026-10-23"
+  },
+  "pairs": 25,
+  "risks": 0,
+  "templatesAdded": 21,
+  "templatesRemoved": 0,
+  "choicesAdded": 28,
+  "fieldsAdded": 85,
+  "optionalFieldsAdded": 85,
+  "interfacesAdded": 0,
+  "depChanges": 30,
+  "depOnlyPairs": 7,
+  "lf": {
+   "2.1": 25,
+   "2.3": 1
+  }
+ },
+ "splice-amulet-name-service": {
+  "versions": 27,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.26",
+   "date": "2026-10-23"
+  },
+  "pairs": 26,
+  "risks": 0,
+  "templatesAdded": 1,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 80,
+  "depOnlyPairs": 25,
+  "lf": {
+   "2.1": 26,
+   "2.3": 1
+  }
+ },
+ "splice-api-featured-app-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-featured-app-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-02-12"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-02-12"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-reward-assignment-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-05-29"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-05-29"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-allocation-instruction-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-allocation-instruction-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-allocation-request-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-allocation-request-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-allocation-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-allocation-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-burn-mint-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-holding-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-holding-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-metadata-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-transfer-events-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-05-05"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-05-05"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-transfer-instruction-v1": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2025-04-22"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-api-token-transfer-instruction-v2": {
+  "versions": 1,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "last": {
+   "version": "1.0.0",
+   "date": "2026-03-26"
+  },
+  "pairs": 0,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 0,
+  "lf": {
+   "2.1": 1
+  }
+ },
+ "splice-app-manager": {
+  "versions": 2,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.1",
+   "date": "2024-09-18"
+  },
+  "pairs": 1,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 1,
+  "lf": {
+   "2.1": 2
+  }
+ },
+ "splice-dso-governance": {
+  "versions": 32,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.31",
+   "date": "2026-10-23"
+  },
+  "pairs": 31,
+  "risks": 0,
+  "templatesAdded": 3,
+  "templatesRemoved": 0,
+  "choicesAdded": 34,
+  "fieldsAdded": 41,
+  "optionalFieldsAdded": 41,
+  "interfacesAdded": 0,
+  "depChanges": 106,
+  "depOnlyPairs": 12,
+  "lf": {
+   "2.1": 31,
+   "2.3": 1
+  }
+ },
+ "splice-test-token-v1": {
+  "versions": 3,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-04-08"
+  },
+  "last": {
+   "version": "1.0.2",
+   "date": "2026-10-23"
+  },
+  "pairs": 2,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 2,
+  "depOnlyPairs": 2,
+  "lf": {
+   "2.1": 2,
+   "2.3": 1
+  }
+ },
+ "splice-test-token-v2": {
+  "versions": 3,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-04-08"
+  },
+  "last": {
+   "version": "1.0.2",
+   "date": "2026-10-23"
+  },
+  "pairs": 2,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 2,
+  "depOnlyPairs": 2,
+  "lf": {
+   "2.1": 2,
+   "2.3": 1
+  }
+ },
+ "splice-token-standard-utils": {
+  "versions": 2,
+  "first": {
+   "version": "2.0.0",
+   "date": "2026-03-27"
+  },
+  "last": {
+   "version": "2.0.1",
+   "date": "2026-10-23"
+  },
+  "pairs": 1,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 0,
+  "depOnlyPairs": 1,
+  "lf": {
+   "2.1": 2
+  }
+ },
+ "splice-token-test-dummy-holding": {
+  "versions": 6,
+  "first": {
+   "version": "0.0.1",
+   "date": "2025-04-22"
+  },
+  "last": {
+   "version": "0.0.6",
+   "date": "2026-10-23"
+  },
+  "pairs": 5,
+  "risks": 0,
+  "templatesAdded": 1,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 5,
+  "depOnlyPairs": 4,
+  "lf": {
+   "2.1": 5,
+   "2.3": 1
+  }
+ },
+ "splice-token-test-trading-app": {
+  "versions": 5,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-07-10"
+  },
+  "last": {
+   "version": "1.0.4",
+   "date": "2026-10-23"
+  },
+  "pairs": 4,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 3,
+  "depOnlyPairs": 4,
+  "lf": {
+   "2.1": 4,
+   "2.3": 1
+  }
+ },
+ "splice-token-test-trading-app-v2": {
+  "versions": 4,
+  "first": {
+   "version": "1.0.0",
+   "date": ""
+  },
+  "last": {
+   "version": "1.0.3",
+   "date": "2026-10-23"
+  },
+  "pairs": 3,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 2,
+  "depOnlyPairs": 3,
+  "lf": {
+   "2.1": 3,
+   "2.3": 1
+  }
+ },
+ "splice-util": {
+  "versions": 10,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.9",
+   "date": "2026-10-23"
+  },
+  "pairs": 9,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 9,
+  "depOnlyPairs": 9,
+  "lf": {
+   "2.1": 9,
+   "2.3": 1
+  }
+ },
+ "splice-util-batched-markers": {
+  "versions": 6,
+  "first": {
+   "version": "1.0.0",
+   "date": "2026-02-04"
+  },
+  "last": {
+   "version": "1.0.5",
+   "date": "2026-10-23"
+  },
+  "pairs": 5,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 1,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 4,
+  "depOnlyPairs": 4,
+  "lf": {
+   "2.1": 5,
+   "2.3": 1
+  }
+ },
+ "splice-util-featured-app-proxies": {
+  "versions": 8,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-09-10"
+  },
+  "last": {
+   "version": "1.2.5",
+   "date": "2026-10-23"
+  },
+  "pairs": 7,
+  "risks": 0,
+  "templatesAdded": 1,
+  "templatesRemoved": 0,
+  "choicesAdded": 2,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 3,
+  "depOnlyPairs": 5,
+  "lf": {
+   "2.1": 7,
+   "2.3": 1
+  }
+ },
+ "splice-util-token-standard-wallet": {
+  "versions": 5,
+  "first": {
+   "version": "1.0.0",
+   "date": "2025-10-30"
+  },
+  "last": {
+   "version": "1.1.2",
+   "date": "2026-10-23"
+  },
+  "pairs": 4,
+  "risks": 0,
+  "templatesAdded": 1,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 14,
+  "depOnlyPairs": 3,
+  "lf": {
+   "2.1": 4,
+   "2.3": 1
+  }
+ },
+ "splice-validator-lifecycle": {
+  "versions": 11,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.10",
+   "date": "2026-10-23"
+  },
+  "pairs": 10,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 18,
+  "depOnlyPairs": 10,
+  "lf": {
+   "2.1": 10,
+   "2.3": 1
+  }
+ },
+ "splice-wallet": {
+  "versions": 27,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.26",
+   "date": "2026-10-23"
+  },
+  "pairs": 26,
+  "risks": 0,
+  "templatesAdded": 3,
+  "templatesRemoved": 0,
+  "choicesAdded": 15,
+  "fieldsAdded": 6,
+  "optionalFieldsAdded": 6,
+  "interfacesAdded": 0,
+  "depChanges": 80,
+  "depOnlyPairs": 18,
+  "lf": {
+   "2.1": 26,
+   "2.3": 1
+  }
+ },
+ "splice-wallet-payments": {
+  "versions": 26,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.25",
+   "date": "2026-10-23"
+  },
+  "pairs": 25,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 55,
+  "depOnlyPairs": 25,
+  "lf": {
+   "2.1": 25,
+   "2.3": 1
+  }
+ },
+ "splitwell": {
+  "versions": 27,
+  "first": {
+   "version": "0.1.0",
+   "date": "2024-09-18"
+  },
+  "last": {
+   "version": "0.1.26",
+   "date": "2026-10-23"
+  },
+  "pairs": 26,
+  "risks": 0,
+  "templatesAdded": 0,
+  "templatesRemoved": 0,
+  "choicesAdded": 0,
+  "fieldsAdded": 0,
+  "optionalFieldsAdded": 0,
+  "interfacesAdded": 0,
+  "depChanges": 80,
+  "depOnlyPairs": 26,
+  "lf": {
+   "2.1": 26,
+   "2.3": 1
+  }
+ }
+}

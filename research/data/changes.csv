@@ -1,0 +1,1040 @@
+package,from,to,to_first_in_repo,kind,module,entity,detail
+splice-amulet,0.1.2,0.1.3,2024-09-18,choice added,Splice.ValidatorLicense,ValidatorLicense.ValidatorLicense_UpdateMetadata,consuming
+splice-amulet,0.1.2,0.1.3,2024-09-18,choice added,Splice.ValidatorLicense,ValidatorLicense.ValidatorLicense_ReportActive,consuming
+splice-amulet,0.1.2,0.1.3,2024-09-18,template field added,Splice.ValidatorLicense,ValidatorLicense.metadata,Optional ValidatorLicenseMetadata
+splice-amulet,0.1.2,0.1.3,2024-09-18,template field added,Splice.ValidatorLicense,ValidatorLicense.lastActiveAt,Optional Time
+splice-amulet,0.1.2,0.1.3,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicense_ReportActive,record
+splice-amulet,0.1.2,0.1.3,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicense_UpdateMetadata,record
+splice-amulet,0.1.2,0.1.3,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicenseMetadata,record
+splice-amulet,0.1.2,0.1.3,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicense_ReportActiveResult,record
+splice-amulet,0.1.2,0.1.3,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicense_UpdateMetadataResult,record
+splice-amulet,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splice-amulet,0.1.4,0.1.5,2024-09-18,template added,Splice.ValidatorLicense,ValidatorLivenessActivityRecord,2 choices
+splice-amulet,0.1.4,0.1.5,2024-09-18,choice added,Splice.ValidatorLicense,ValidatorLicense.ValidatorLicense_RecordValidatorLivenessActivity,consuming
+splice-amulet,0.1.4,0.1.5,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLivenessActivityRecord_DsoExpire,record
+splice-amulet,0.1.4,0.1.5,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicense_RecordValidatorLivenessActivity,record
+splice-amulet,0.1.4,0.1.5,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLivenessActivityRecord_DsoExpireResult,enum
+splice-amulet,0.1.4,0.1.5,2024-09-18,data type added,Splice.ValidatorLicense,ValidatorLicense_RecordValidatorLivenessActivityResult,record
+splice-amulet,0.1.4,0.1.5,2024-09-18,variant constructor added,Splice.AmuletRules,TransferInput.InputValidatorLivenessActivityRecord,ContractId ValidatorLivenessActivityRecord
+splice-amulet,0.1.4,0.1.5,2024-09-18,record field added,Splice.AmuletRules,AmuletRules_ClaimExpiredRewards.optValidatorLivenessActivityRecordCids,Optional [ContractId ValidatorLivenessActivityRecord]
+splice-amulet,0.1.5,0.1.6,2024-11-06,template added,Splice.AmuletRules,ExternalPartySetupProposal,2 choices
+splice-amulet,0.1.5,0.1.6,2024-11-06,template added,Splice.AmuletRules,TransferPreapproval,6 choices
+splice-amulet,0.1.5,0.1.6,2024-11-06,template added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,2 choices
+splice-amulet,0.1.5,0.1.6,2024-11-06,template added,Splice.ExternalPartyAmuletRules,TransferCommand,4 choices
+splice-amulet,0.1.5,0.1.6,2024-11-06,template added,Splice.ExternalPartyAmuletRules,TransferCommandCounter,1 choices
+splice-amulet,0.1.5,0.1.6,2024-11-06,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_CreateExternalPartySetupProposal,non-consuming
+splice-amulet,0.1.5,0.1.6,2024-11-06,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_CreateTransferPreapproval,non-consuming
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_CancelResult,enum
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_ExpireResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_RenewResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_SendResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_Cancel,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_Expire,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_Renew,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_Send,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,TransferPreapproval_Fetch,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,ExternalPartySetupProposal_AcceptResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,ExternalPartySetupProposal_Accept,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,AmuletRules_CreateTransferPreapprovalResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,AmuletRules_CreateExternalPartySetupProposalResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,AmuletRules_CreateTransferPreapproval,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.AmuletRules,AmuletRules_CreateExternalPartySetupProposal,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommand_ExpireResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommand_WithdrawResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommandResult,variant
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommandResult.TransferCommandResultFailure,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommandResult.TransferCommandResultSuccess,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommand_SendResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommand_Expire,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommand_Withdraw,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,TransferCommand_Send,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_CreateTransferCommandResult,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_CreateTransferCommand,record
+splice-amulet,0.1.5,0.1.6,2024-11-06,record field added,Splice.AmuletConfig,AmuletConfig.transferPreapprovalFee,Optional (Numeric 10)
+splice-amulet,0.1.7,0.1.8,2025-04-10,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_SetConfig,consuming
+splice-amulet,0.1.7,0.1.8,2025-04-10,data type added,Splice.AmuletRules,AmuletRules_SetConfig,record
+splice-amulet,0.1.7,0.1.8,2025-04-10,data type added,Splice.AmuletRules,AmuletRules_SetConfigResult,record
+splice-amulet,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splice-amulet,0.1.8,0.1.9,2025-04-22,template added,Splice.Amulet,FeaturedAppActivityMarker,1 choices
+splice-amulet,0.1.8,0.1.9,2025-04-22,template added,Splice.AmuletTransferInstruction,AmuletTransferInstruction,1 choices
+splice-amulet,0.1.8,0.1.9,2025-04-22,template added,Splice.AmuletAllocation,AmuletAllocation,1 choices
+splice-amulet,0.1.8,0.1.9,2025-04-22,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_ConvertFeaturedAppActivityMarkers,non-consuming
+splice-amulet,0.1.8,0.1.9,2025-04-22,implements added,Splice.Amulet,Amulet,Splice.Api.Token.HoldingV1:Holding
+splice-amulet,0.1.8,0.1.9,2025-04-22,template field added,Splice.Amulet,AppRewardCoupon.beneficiary,Optional Party
+splice-amulet,0.1.8,0.1.9,2025-04-22,implements added,Splice.Amulet,FeaturedAppRight,Splice.Api.FeaturedAppRightV1:FeaturedAppRight
+splice-amulet,0.1.8,0.1.9,2025-04-22,implements added,Splice.Amulet,LockedAmulet,Splice.Api.Token.HoldingV1:Holding
+splice-amulet,0.1.8,0.1.9,2025-04-22,implements added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,Splice.Api.Token.TransferInstructionV1:TransferFactory
+splice-amulet,0.1.8,0.1.9,2025-04-22,implements added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,Splice.Api.Token.AllocationInstructionV1:AllocationFactory
+splice-amulet,0.1.8,0.1.9,2025-04-22,template field added,Splice.ExternalPartyAmuletRules,TransferCommand.description,Optional Text
+splice-amulet,0.1.8,0.1.9,2025-04-22,data type added,Splice.AmuletRules,AmuletRules_ConvertFeaturedAppActivityMarkers,record
+splice-amulet,0.1.8,0.1.9,2025-04-22,data type added,Splice.AmuletRules,AmuletRules_ConvertFeaturedAppActivityMarkersResult,record
+splice-amulet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Amulet.TokenApiUtils,TxKind,enum
+splice-amulet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Fees,RatePerDay,record
+splice-amulet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Amulet.TwoStepTransfer,TwoStepTransfer,record
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,TransferPreapproval_RenewResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,TransferPreapproval_SendResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,TransferPreapproval_Send.description,Optional Text
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,AmuletRules_CreateTransferPreapprovalResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,AmuletRules_CreateExternalPartySetupProposalResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,AmuletRules_BuyMemberTrafficResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,TransferResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,Transfer.beneficiaries,Optional [AppRewardBeneficiary]
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletRules,AmuletRules_DevNet_TapResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.Amulet,LockedAmulet_ExpireAmuletResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.Amulet,LockedAmulet_OwnerExpireLockResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.Amulet,LockedAmulet_UnlockResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.Amulet,Amulet_ExpireResult.meta,Optional Metadata
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.AmuletConfig,AmuletConfig.featuredAppActivityMarkerAmount,Optional (Numeric 10)
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_CreateTransferCommand.description,Optional Text
+splice-amulet,0.1.8,0.1.9,2025-04-22,record field added,Splice.Expiry,TimeLock.optContext,Optional Text
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-featured-app-v1,1.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-holding-v1,1.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-metadata-v1,1.0.0
+splice-amulet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-transfer-instruction-v1,1.0.0
+splice-amulet,0.1.9,0.1.10,2025-07-01,template added,Splice.Amulet,UnclaimedActivityRecord,2 choices
+splice-amulet,0.1.9,0.1.10,2025-07-01,choice added,Splice.AmuletRules,ExternalPartySetupProposal.ExternalPartySetupProposal_Reject,consuming
+splice-amulet,0.1.9,0.1.10,2025-07-01,choice added,Splice.AmuletRules,ExternalPartySetupProposal.ExternalPartySetupProposal_Withdraw,consuming
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.AmuletRules,ExternalPartySetupProposal_WithdrawResult,record
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.AmuletRules,ExternalPartySetupProposal_RejectResult,record
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.AmuletRules,ExternalPartySetupProposal_Withdraw,record
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.AmuletRules,ExternalPartySetupProposal_Reject,record
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.Amulet,UnclaimedActivityRecord_DsoExpire,record
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.Amulet,UnclaimedActivityRecord_DsoExpireResult,record
+splice-amulet,0.1.9,0.1.10,2025-07-01,data type added,Splice.Amulet,UnclaimedActivityRecord_ArchiveAsBeneficiaryResult,enum
+splice-amulet,0.1.9,0.1.10,2025-07-01,record field added,Splice.AmuletRules,TransferSummary.inputUnclaimedActivityRecordAmount,Optional (Numeric 10)
+splice-amulet,0.1.9,0.1.10,2025-07-01,variant constructor added,Splice.AmuletRules,TransferInput.InputUnclaimedActivityRecord,ContractId UnclaimedActivityRecord
+splice-amulet,0.1.9,0.1.10,2025-07-01,record field added,Splice.AmuletRules,TransferInputsSummary.totalUnclaimedActivityRecordAmount,Optional (Numeric 10)
+splice-amulet,0.1.10,0.1.11,2025-07-04,record field added,Splice.AmuletRules,AmuletRules_BuyMemberTraffic.expectedDso,Optional Party
+splice-amulet,0.1.10,0.1.11,2025-07-04,record field added,Splice.AmuletRules,AmuletRules_CreateTransferPreapproval.expectedDso,Optional Party
+splice-amulet,0.1.10,0.1.11,2025-07-04,record field added,Splice.AmuletRules,AmuletRules_CreateExternalPartySetupProposal.expectedDso,Optional Party
+splice-amulet,0.1.10,0.1.11,2025-07-04,record field added,Splice.AmuletRules,AmuletRules_Transfer.expectedDso,Optional Party
+splice-amulet,0.1.10,0.1.11,2025-07-04,record field added,Splice.AmuletRules,AmuletRules_ComputeFees.expectedDso,Optional Party
+splice-amulet,0.1.10,0.1.11,2025-07-04,record field added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_CreateTransferCommand.expectedDso,Optional Party
+splice-amulet,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splice-amulet,0.1.12,0.1.13,2025-07-24,record field added,Splice.AmuletRules,AmuletRules_Bootstrap_Rounds.initialRound,Optional Int
+splice-amulet,0.1.12,0.1.13,2025-07-24,record field added,Splice.AmuletRules,AmuletRules_Bootstrap_RoundsResult.initialRound,Optional Round
+splice-amulet,0.1.14,0.1.15,2026-01-19,template added,Splice.Amulet,DevelopmentFundCoupon,4 choices
+splice-amulet,0.1.14,0.1.15,2026-01-19,template added,Splice.Amulet,UnclaimedDevelopmentFundCoupon,1 choices
+splice-amulet,0.1.14,0.1.15,2026-01-19,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_MergeUnclaimedDevelopmentFundCoupons,non-consuming
+splice-amulet,0.1.14,0.1.15,2026-01-19,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_AllocateDevelopmentFundCoupon,non-consuming
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.AmuletRules,AmuletRules_AllocateDevelopmentFundCoupon,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.AmuletRules,AmuletRules_MergeUnclaimedDevelopmentFundCoupons,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.AmuletRules,AmuletRules_AllocateDevelopmentFundCouponResult,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.AmuletRules,AmuletRules_MergeUnclaimedDevelopmentFundCouponsResult,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.Amulet,DevelopmentFundCoupon_DsoExpire,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.Amulet,DevelopmentFundCoupon_Reject,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.Amulet,DevelopmentFundCoupon_Withdraw,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.Amulet,DevelopmentFundCoupon_DsoExpireResult,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.Amulet,DevelopmentFundCoupon_RejectResult,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,data type added,Splice.Amulet,DevelopmentFundCoupon_WithdrawResult,record
+splice-amulet,0.1.14,0.1.15,2026-01-19,record field added,Splice.AmuletRules,TransferSummary.inputDevelopmentFundAmount,Optional (Numeric 10)
+splice-amulet,0.1.14,0.1.15,2026-01-19,variant constructor added,Splice.AmuletRules,TransferInput.InputDevelopmentFundCoupon,ContractId DevelopmentFundCoupon
+splice-amulet,0.1.14,0.1.15,2026-01-19,record field added,Splice.AmuletRules,TransferInputsSummary.totalDevelopmentFundAmount,Optional (Numeric 10)
+splice-amulet,0.1.14,0.1.15,2026-01-19,record field added,Splice.AmuletRules,AmuletRules_MiningRound_StartIssuingResult.unclaimedDevelopmentFundCouponCid,Optional (ContractId UnclaimedDevelopmentFundCoupon)
+splice-amulet,0.1.14,0.1.15,2026-01-19,record field added,Splice.AmuletConfig,AmuletConfig.optDevelopmentFundManager,Optional Party
+splice-amulet,0.1.14,0.1.15,2026-01-19,record field added,Splice.Issuance,IssuingRoundParameters.optAmuletsToIssueToDevelopmentFund,Optional (Numeric 10)
+splice-amulet,0.1.14,0.1.15,2026-01-19,record field added,Splice.Issuance,IssuanceConfig.optDevelopmentFundPercentage,Optional (Numeric 10)
+splice-amulet,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splice-amulet,0.1.15,0.1.16,2026-02-09,implements added,Splice.Amulet,FeaturedAppActivityMarker,Splice.Api.FeaturedAppRightV2:FeaturedAppActivityMarker
+splice-amulet,0.1.15,0.1.16,2026-02-09,implements added,Splice.Amulet,FeaturedAppRight,Splice.Api.FeaturedAppRightV2:FeaturedAppRight
+splice-amulet,0.1.15,0.1.16,2026-02-09,record field added,Splice.AmuletRules,AmuletRules_ConvertFeaturedAppActivityMarkers.observers,Optional [Party]
+splice-amulet,0.1.15,0.1.16,2026-02-09,dependency added,,splice-api-featured-app-v2,1.0.0
+splice-amulet,0.1.16,0.1.17,2026-03-13,template added,Splice.ExternalPartyConfigState,ExternalPartyConfigState,1 choices
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_BootstrapExternalPartyConfigState,non-consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_Amulet_ExpireTransferInstructions,non-consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_UpdateExternalPartyConfigStates,non-consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,template field added,Splice.AmuletRules,AmuletRules.contractStateSchemaVersion,Optional Int
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.AmuletRules,TransferPreapproval.TransferPreapproval_SendV2,non-consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.Amulet,Amulet.Amulet_ExpireV2,consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.Amulet,LockedAmulet.LockedAmulet_UnlockV2,consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.Amulet,LockedAmulet.LockedAmulet_OwnerExpireLockV2,consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.Amulet,LockedAmulet.LockedAmulet_ExpireAmuletV2,consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules.ExternalPartyAmuletRules_ExpireAmuletAllocations,non-consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,choice added,Splice.AmuletAllocation,AmuletAllocation.AmuletAllocation_DsoExpire,consuming
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,TransferPreapproval_SendV2Result,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,TransferPreapproval_SendV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,ExternalPartyTransferContext,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,TransferContextSummaryV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,ValidatedOpenMiningRounds,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,OpenMiningRoundTriple,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_UpdateExternalPartyConfigStates,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_Amulet_ExpireTransferInstructions,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_BootstrapExternalPartyConfigState,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_UpdateExternalPartyConfigStatesResult,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_BootstrapExternalPartyConfigStateResult,enum
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_ExpireTransferInstructionInput,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletRules,AmuletRules_Amulet_ExpireTransferInstructionsResult,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,LockedAmulet_ExpireAmuletV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,LockedAmulet_OwnerExpireLockV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,LockedAmulet_UnlockV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,Amulet_ExpireV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,LockedAmulet_ExpireAmuletV2Result,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,LockedAmulet_OwnerExpireLockV2Result,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,LockedAmulet_UnlockV2Result,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,Amulet_ExpireV2Result,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.Amulet,AmuletExpireV2Summary,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletConfig,TransferConfigV2,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_ExpireAmuletAllocations,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_ExpireAmuletAllocationsResult,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_ExpireAmuletAllocationInput,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletAllocation,AmuletAllocation_DsoExpire,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,data type added,Splice.AmuletAllocation,AmuletAllocation_DsoExpireResult,record
+splice-amulet,0.1.16,0.1.17,2026-03-13,record field added,Splice.AmuletConfig,AmuletConfig.externalPartyConfigStateTickDuration,Optional RelTime
+splice-amulet,0.1.17,0.1.18,2026-03-27,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-amulet,0.1.17,0.1.18,2026-03-27,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splice-amulet,0.1.18,0.1.19,2026-04-21,template added,Splice.Amulet,RewardCouponV2,1 choices
+splice-amulet,0.1.18,0.1.19,2026-04-21,template added,Splice.Amulet.RewardAccountingV2,CalculateRewardsV2,1 choices
+splice-amulet,0.1.18,0.1.19,2026-04-21,template added,Splice.Amulet.RewardAccountingV2,ProcessRewardsV2,2 choices
+splice-amulet,0.1.18,0.1.19,2026-04-21,template field added,Splice.ExternalPartyConfigState,ExternalPartyConfigState.rewardCalculationVersion,Optional RewardVersion
+splice-amulet,0.1.18,0.1.19,2026-04-21,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_ClaimExpiredRewardsV2,non-consuming
+splice-amulet,0.1.18,0.1.19,2026-04-21,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_StartProcessingRewardsV2,non-consuming
+splice-amulet,0.1.18,0.1.19,2026-04-21,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_UnhideRewardCouponsV2,non-consuming
+splice-amulet,0.1.18,0.1.19,2026-04-21,choice added,Splice.AmuletRules,AmuletRules.AmuletRules_ArchiveDryRunRewardAccountingV2,non-consuming
+splice-amulet,0.1.18,0.1.19,2026-04-21,template field added,Splice.Round,OpenMiningRound.trafficPrice,Optional (Numeric 10)
+splice-amulet,0.1.18,0.1.19,2026-04-21,template field added,Splice.Round,OpenMiningRound.rewardConfig,Optional RewardConfig
+splice-amulet,0.1.18,0.1.19,2026-04-21,template field added,Splice.Round,SummarizingMiningRound.trafficPrice,Optional (Numeric 10)
+splice-amulet,0.1.18,0.1.19,2026-04-21,template field added,Splice.Round,SummarizingMiningRound.rewardConfig,Optional RewardConfig
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_ArchiveDryRunRewardAccountingV2,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_UnhideRewardCouponsV2,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_StartProcessingRewardsV2,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_ClaimExpiredRewardsV2,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_ArchiveDryRunRewardAccountingV2Result,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_UnhideRewardCouponsV2Result,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_StartProcessingRewardsV2Result,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletRules,AmuletRules_ClaimExpiredRewardsV2Result,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletConfig,RewardConfig,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.AmuletConfig,RewardVersion,enum
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.Amulet.CryptoHash,Hash,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.Amulet.RewardAccountingV2,ProcessRewardsV2_ProcessBatch,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.Amulet.RewardAccountingV2,ProcessRewardsV2_ProcessBatchResult,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.Amulet.RewardAccountingV2,Batch,variant
+splice-amulet,0.1.18,0.1.19,2026-04-21,data type added,Splice.Amulet.RewardAccountingV2,MintingAllowance,record
+splice-amulet,0.1.18,0.1.19,2026-04-21,variant constructor added,Splice.AmuletRules,TransferInput.InputRewardCouponV2,ContractId RewardCouponV2
+splice-amulet,0.1.18,0.1.19,2026-04-21,record field added,Splice.AmuletRules,TransferContextSummaryV2.rewardCalculationVersion,Optional RewardVersion
+splice-amulet,0.1.18,0.1.19,2026-04-21,record field added,Splice.AmuletConfig,AmuletConfig.rewardConfig,Optional RewardConfig
+splice-amulet,0.1.18,0.1.19,2026-04-21,dependency added,,splice-api-reward-assignment-v1,1.0.0
+splice-amulet,0.1.19,0.1.20,2026-06-15,record field added,Splice.AmuletRules,AmuletRules_CreateTransferPreapproval.optCreatedAt,Optional Time
+splice-amulet,0.1.19,0.1.20,2026-06-15,record field added,Splice.AmuletRules,AmuletRules_CreateExternalPartySetupProposal.optCreatedAt,Optional Time
+splice-amulet,0.1.19,0.1.20,2026-06-15,record field added,Splice.AmuletConfig,AmuletConfig.transferPreapprovalBaseDuration,Optional RelTime
+splice-amulet,0.1.20,0.1.21,2026-06-22,template added,Splice.AmuletAllocationV2,AmuletAllocationV2,1 choices
+splice-amulet,0.1.20,0.1.21,2026-06-22,template added,Splice.AmuletEventLog,AmuletEventLog,1 choices
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.ExternalPartyConfigState,ExternalPartyConfigState,Splice.Api.Token.TransferEventsV2:EventLog
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.AmuletRules,AmuletRules,Splice.Api.Token.TransferEventsV2:EventLog
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.Amulet,Amulet,Splice.Api.Token.HoldingV2:Holding
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.Amulet,LockedAmulet,Splice.Api.Token.HoldingV2:Holding
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.AmuletTransferInstruction,AmuletTransferInstruction,Splice.Api.Token.TransferInstructionV2:TransferInstruction
+splice-amulet,0.1.20,0.1.21,2026-06-22,choice added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules.ExternalPartyAmuletRules_ExpireAmuletAllocationsV2,non-consuming
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,Splice.Api.Token.TransferEventsV2:EventLog
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,Splice.Api.Token.AllocationInstructionV2:AllocationFactory
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,Splice.Api.Token.AllocationV2:SettlementFactory
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules,Splice.Api.Token.TransferInstructionV2:TransferFactory
+splice-amulet,0.1.20,0.1.21,2026-06-22,template field added,Splice.AmuletAllocation,AmuletAllocation.expiresAt,Optional Time
+splice-amulet,0.1.20,0.1.21,2026-06-22,implements added,Splice.AmuletAllocation,AmuletAllocation,Splice.Api.Token.AllocationV2:Allocation
+splice-amulet,0.1.20,0.1.21,2026-06-22,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_ExpireAmuletAllocationsV2,record
+splice-amulet,0.1.20,0.1.21,2026-06-22,data type added,Splice.ExternalPartyAmuletRules,ExternalPartyAmuletRules_ExpireAmuletAllocationsV2Result,record
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletRules,TransferPreapproval_SendV2.meta,Optional Metadata
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletRules,TransferOutput.meta,Optional Metadata
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletRules,PreprocessedTransferOutput.meta,Optional Metadata
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletRules,TransferContextSummaryV2.eventLogCid,Optional (ContractId EventLog)
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletRules,AmuletRules_Mint.reason,Optional Text
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletConfig,TransferConfigV2.tokenStandardMaxTTL,Optional RelTime
+splice-amulet,0.1.20,0.1.21,2026-06-22,record field added,Splice.AmuletConfig,TransferConfig.tokenStandardMaxTTL,Optional RelTime
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-v2,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-holding-v2,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splice-amulet,0.1.20,0.1.21,2026-06-22,dependency added,,splice-token-standard-utils,2.0.0
+splice-amulet,0.1.21,0.1.22,2026-07-08,choice added,Splice.Amulet,FeaturedAppRight.FeaturedAppRight_Update,consuming
+splice-amulet,0.1.21,0.1.22,2026-07-08,template field added,Splice.Amulet,FeaturedAppRight.activityWeight,Optional (Numeric 10)
+splice-amulet,0.1.21,0.1.22,2026-07-08,data type added,Splice.Amulet,FeaturedAppRight_Update,record
+splice-amulet,0.1.21,0.1.22,2026-07-08,data type added,Splice.Amulet,FeaturedAppRight_UpdateResult,record
+splice-amulet,0.1.21,0.1.22,2026-07-08,record field added,Splice.AmuletRules,AmuletRules_DevNet_FeatureApp.activityWeight,Optional (Numeric 10)
+splice-amulet,0.1.22,0.1.23,2026-08-07,template field added,Splice.ExternalPartyConfigState,ExternalPartyConfigState.amuletSwitchOverTimes,Optional (TextMap Time)
+splice-amulet,0.1.22,0.1.23,2026-08-07,template field added,Splice.Amulet,DevelopmentFundCoupon.mintAfter,Optional Time
+splice-amulet,0.1.22,0.1.23,2026-08-07,record field added,Splice.AmuletRules,TransferContextSummaryV2.developmentFundManagerBlacklist,Optional [Party]
+splice-amulet,0.1.22,0.1.23,2026-08-07,record field added,Splice.AmuletRules,AmuletRules_AllocateDevelopmentFundCoupon.mintAfter,Optional Time
+splice-amulet,0.1.22,0.1.23,2026-08-07,record field added,Splice.AmuletConfig,AmuletConfig.developmentFundManagerBlacklist,Optional [Party]
+splice-amulet,0.1.22,0.1.23,2026-08-07,record field added,Splice.AmuletConfig,AmuletConfig.minDevelopmentFundMintingDelay,Optional RelTime
+splice-amulet,0.1.22,0.1.23,2026-08-07,record field added,Splice.AmuletConfig,AmuletConfig.amuletSwitchOverTimes,Optional (TextMap Time)
+splice-amulet,0.1.22,0.1.23,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splice-amulet,0.1.24,0.1.25,2026-10-23,template added,Splice.GovernanceLock.Transfer,GovernanceLockTransfer,2 choices
+splice-amulet,0.1.24,0.1.25,2026-10-23,template added,Splice.GovernanceLock.Substitution,GovernanceLockSubstitution,2 choices
+splice-amulet,0.1.24,0.1.25,2026-10-23,template added,Splice.GovernanceLock,GovernanceLock,3 choices
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.ExternalPartyConfigState,ExternalPartyConfigState.governanceLockConfig,Optional GovernanceLockConfig
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.ExternalPartyConfigState,ExternalPartyConfigState.trafficPrice,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.ExternalPartyConfigState,ExternalPartyConfigState.supportedSynchronizerIds,Optional [Text]
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.ExternalPartyConfigState,ExternalPartyConfigState.minTrafficTopupAmount,Optional Int
+splice-amulet,0.1.24,0.1.25,2026-10-23,choice added,Splice.Amulet,FeaturedAppRight.FeaturedAppRight_UpdateConfig,consuming
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.Amulet,FeaturedAppRight.appKind,Optional FeaturedAppKind
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.Amulet,FeaturedAppRight.opsParties,Optional [Party]
+splice-amulet,0.1.24,0.1.25,2026-10-23,template field added,Splice.Round,IssuingMiningRound.optIssuancePerFeaturedAssetRewardCoupon,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.Amulet,FeaturedAppRight_UpdateConfig,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.Amulet,FeaturedAppConfig,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.Amulet,FeaturedAppKind,enum
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.Amulet,FeaturedAppRight_UpdateConfigResult,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock.Transfer,GovernanceLockTransfer_DsoExpireResult,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock.Transfer,GovernanceLockTransfer_DsoExpire,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock.Substitution,GovernanceLockSubstitution_DsoExpireResult,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock.Substitution,GovernanceLockSubstitution_DsoExpire,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.AmuletConfig,GovernanceLockConfig,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLock_DsoExpireResult,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLock_DsoConvertProvisionalFeaturedAppLockResult,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLock_DsoConvertProvisionalFeaturedAppLock,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLock_DsoExpire,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLockKey,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLockSpecification,variant
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,FullLockSpecification,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,VestingLockSpecification,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLockKind,variant
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLockKind.GLK_FeaturedApp,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLockKind.GLK_ProvisionalFeaturedApp,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,data type added,Splice.GovernanceLock,GovernanceLockKind.GLK_SuperValidatorRightsOwner,record
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.AmuletRules,AmuletRules_DevNet_FeatureApp.appKind,Optional FeaturedAppKind
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.AmuletRules,AmuletRules_DevNet_FeatureApp.opsParties,Optional [Party]
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.AmuletConfig,AmuletConfig.governanceLockConfig,Optional GovernanceLockConfig
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.AmuletConfig,RewardConfig.extraFeaturedAssetActivityWeight,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.AmuletConfig,RewardConfig.maxExtraFeaturedAssetActivityWeightPerAsset,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.AmuletConfig,RewardConfig.dsoAppActivityWeight,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.Issuance,OpenMiningRoundSummary.optIssuancePerFeaturedAppRewardCoupon,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.Issuance,OpenMiningRoundSummary.optUnclaimedAppRewards,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.Issuance,OpenMiningRoundSummary.optTotalFeaturedAssetRewardCoupons,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,record field added,Splice.Issuance,OpenMiningRoundSummary.optIssuancePerFeaturedAssetRewardCoupon,Optional (Numeric 10)
+splice-amulet,0.1.24,0.1.25,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-amulet,0.1.24,0.1.25,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splice-amulet-name-service,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-amulet,0.1.0 -> 0.1.1
+splice-amulet-name-service,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-wallet-payments,0.1.0 -> 0.1.1
+splice-amulet-name-service,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-amulet,0.1.1 -> 0.1.2
+splice-amulet-name-service,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-wallet-payments,0.1.1 -> 0.1.2
+splice-amulet-name-service,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-amulet,0.1.2 -> 0.1.3
+splice-amulet-name-service,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-wallet-payments,0.1.2 -> 0.1.3
+splice-amulet-name-service,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-amulet,0.1.3 -> 0.1.4
+splice-amulet-name-service,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splice-amulet-name-service,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-wallet-payments,0.1.3 -> 0.1.4
+splice-amulet-name-service,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-amulet,0.1.4 -> 0.1.5
+splice-amulet-name-service,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-wallet-payments,0.1.4 -> 0.1.5
+splice-amulet-name-service,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-amulet,0.1.5 -> 0.1.6
+splice-amulet-name-service,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-wallet-payments,0.1.5 -> 0.1.6
+splice-amulet-name-service,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-amulet,0.1.6 -> 0.1.7
+splice-amulet-name-service,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-wallet-payments,0.1.6 -> 0.1.7
+splice-amulet-name-service,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-amulet,0.1.7 -> 0.1.8
+splice-amulet-name-service,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splice-amulet-name-service,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-wallet-payments,0.1.7 -> 0.1.8
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-amulet,0.1.8 -> 0.1.9
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-wallet-payments,0.1.8 -> 0.1.9
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-featured-app-v1,1.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-holding-v1,1.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-metadata-v1,1.0.0
+splice-amulet-name-service,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-transfer-instruction-v1,1.0.0
+splice-amulet-name-service,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-amulet,0.1.9 -> 0.1.10
+splice-amulet-name-service,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-wallet-payments,0.1.9 -> 0.1.10
+splice-amulet-name-service,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-amulet,0.1.10 -> 0.1.11
+splice-amulet-name-service,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-wallet-payments,0.1.10 -> 0.1.11
+splice-amulet-name-service,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-amulet,0.1.11 -> 0.1.12
+splice-amulet-name-service,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splice-amulet-name-service,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-wallet-payments,0.1.11 -> 0.1.12
+splice-amulet-name-service,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-amulet,0.1.12 -> 0.1.13
+splice-amulet-name-service,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-wallet-payments,0.1.12 -> 0.1.13
+splice-amulet-name-service,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-amulet,0.1.13 -> 0.1.14
+splice-amulet-name-service,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-wallet-payments,0.1.13 -> 0.1.14
+splice-amulet-name-service,0.1.14,0.1.15,2025-09-24,template added,Splice.Ans.AmuletConversionRateFeed,AmuletConversionRateFeed,3 choices
+splice-amulet-name-service,0.1.14,0.1.15,2025-09-24,data type added,Splice.Ans.AmuletConversionRateFeed,AmuletConversionRateFeed_UpdateResult,record
+splice-amulet-name-service,0.1.14,0.1.15,2025-09-24,data type added,Splice.Ans.AmuletConversionRateFeed,AmuletConversionRateFeed_ArchiveAsDsoResult,enum
+splice-amulet-name-service,0.1.14,0.1.15,2025-09-24,data type added,Splice.Ans.AmuletConversionRateFeed,AmuletConversionRateFeed_Update,record
+splice-amulet-name-service,0.1.14,0.1.15,2025-09-24,data type added,Splice.Ans.AmuletConversionRateFeed,AmuletConversionRateFeed_ArchiveAsDso,record
+splice-amulet-name-service,0.1.14,0.1.15,2025-09-24,data type added,Splice.Ans.AmuletConversionRateFeed,MarkerContext,record
+splice-amulet-name-service,0.1.15,0.1.16,2026-01-19,dependency changed,,splice-amulet,0.1.14 -> 0.1.15
+splice-amulet-name-service,0.1.15,0.1.16,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splice-amulet-name-service,0.1.15,0.1.16,2026-01-19,dependency changed,,splice-wallet-payments,0.1.14 -> 0.1.15
+splice-amulet-name-service,0.1.16,0.1.17,2026-02-09,dependency changed,,splice-amulet,0.1.15 -> 0.1.16
+splice-amulet-name-service,0.1.16,0.1.17,2026-02-09,dependency changed,,splice-wallet-payments,0.1.15 -> 0.1.16
+splice-amulet-name-service,0.1.16,0.1.17,2026-02-09,dependency added,,splice-api-featured-app-v2,1.0.0
+splice-amulet-name-service,0.1.17,0.1.18,2026-03-13,dependency changed,,splice-amulet,0.1.16 -> 0.1.17
+splice-amulet-name-service,0.1.17,0.1.18,2026-03-13,dependency changed,,splice-wallet-payments,0.1.16 -> 0.1.17
+splice-amulet-name-service,0.1.18,0.1.19,2026-03-27,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-amulet-name-service,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-amulet,0.1.17 -> 0.1.18
+splice-amulet-name-service,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splice-amulet-name-service,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-wallet-payments,0.1.17 -> 0.1.18
+splice-amulet-name-service,0.1.19,0.1.20,2026-04-21,dependency changed,,splice-amulet,0.1.18 -> 0.1.19
+splice-amulet-name-service,0.1.19,0.1.20,2026-04-21,dependency changed,,splice-wallet-payments,0.1.18 -> 0.1.19
+splice-amulet-name-service,0.1.19,0.1.20,2026-04-21,dependency added,,splice-api-reward-assignment-v1,1.0.0
+splice-amulet-name-service,0.1.20,0.1.21,2026-06-15,dependency changed,,splice-amulet,0.1.19 -> 0.1.20
+splice-amulet-name-service,0.1.20,0.1.21,2026-06-15,dependency changed,,splice-wallet-payments,0.1.19 -> 0.1.20
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-amulet,0.1.20 -> 0.1.21
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-wallet-payments,0.1.20 -> 0.1.21
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-v2,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-holding-v2,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splice-amulet-name-service,0.1.21,0.1.22,2026-06-22,dependency added,,splice-token-standard-utils,2.0.0
+splice-amulet-name-service,0.1.22,0.1.23,2026-07-08,dependency changed,,splice-amulet,0.1.21 -> 0.1.22
+splice-amulet-name-service,0.1.22,0.1.23,2026-07-08,dependency changed,,splice-wallet-payments,0.1.21 -> 0.1.22
+splice-amulet-name-service,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-amulet,0.1.22 -> 0.1.23
+splice-amulet-name-service,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splice-amulet-name-service,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-wallet-payments,0.1.22 -> 0.1.23
+splice-amulet-name-service,0.1.24,0.1.25,2026-09-17,dependency changed,,splice-amulet,0.1.23 -> 0.1.24
+splice-amulet-name-service,0.1.24,0.1.25,2026-09-17,dependency changed,,splice-wallet-payments,0.1.23 -> 0.1.24
+splice-amulet-name-service,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-amulet,0.1.24 -> 0.1.25
+splice-amulet-name-service,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-amulet-name-service,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splice-amulet-name-service,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-wallet-payments,0.1.24 -> 0.1.25
+splice-dso-governance,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-amulet,0.1.0 -> 0.1.1
+splice-dso-governance,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-amulet-name-service,0.1.0 -> 0.1.1
+splice-dso-governance,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-wallet-payments,0.1.0 -> 0.1.1
+splice-dso-governance,0.1.1,0.1.2,2024-09-18,choice added,Splice.DsoRules,DsoRules.DsoRules_MergeSvRewardState,non-consuming
+splice-dso-governance,0.1.1,0.1.2,2024-09-18,data type added,Splice.DsoRules,DsoRules_MergeSvRewardState,record
+splice-dso-governance,0.1.1,0.1.2,2024-09-18,data type added,Splice.DsoRules,DsoRules_MergeSvRewardStateResult,record
+splice-dso-governance,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-amulet,0.1.1 -> 0.1.2
+splice-dso-governance,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-amulet-name-service,0.1.1 -> 0.1.2
+splice-dso-governance,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-wallet-payments,0.1.1 -> 0.1.2
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,choice added,Splice.DsoRules,DsoRules.DsoRules_UpdateSvRewardWeight,consuming
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,data type added,Splice.DsoRules,DsoRules_UpdateSvRewardWeight,record
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,data type added,Splice.DsoRules,DsoRules_UpdateSvRewardWeightResult,record
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,record field added,Splice.DSO.DecentralizedSynchronizer,SynchronizerConfig.acsCommitmentReconciliationInterval,Optional Int
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,record field added,Splice.DsoRules,DsoRules_OnboardValidator.version,Optional Text
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,record field added,Splice.DsoRules,DsoRules_OnboardValidator.contactPoint,Optional Text
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_UpdateSvRewardWeight,DsoRules_UpdateSvRewardWeight
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-amulet,0.1.2 -> 0.1.3
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-amulet-name-service,0.1.2 -> 0.1.3
+splice-dso-governance,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-wallet-payments,0.1.2 -> 0.1.3
+splice-dso-governance,0.1.4,0.1.5,2024-09-18,choice added,Splice.DsoRules,DsoRules.DsoRules_PruneAmuletConfigSchedule,non-consuming
+splice-dso-governance,0.1.4,0.1.5,2024-09-18,data type added,Splice.DsoRules,DsoRules_PruneAmuletConfigSchedule,record
+splice-dso-governance,0.1.4,0.1.5,2024-09-18,data type added,Splice.DsoRules,DsoRules_PruneAmuletConfigScheduleResult,record
+splice-dso-governance,0.1.5,0.1.6,2024-09-18,dependency changed,,splice-amulet,0.1.3 -> 0.1.4
+splice-dso-governance,0.1.5,0.1.6,2024-09-18,dependency changed,,splice-amulet-name-service,0.1.3 -> 0.1.4
+splice-dso-governance,0.1.5,0.1.6,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splice-dso-governance,0.1.5,0.1.6,2024-09-18,dependency changed,,splice-wallet-payments,0.1.3 -> 0.1.4
+splice-dso-governance,0.1.6,0.1.7,2024-09-18,data type added,Splice.DSO.DecentralizedSynchronizer,LegacySequencerConfig,record
+splice-dso-governance,0.1.6,0.1.7,2024-09-18,record field added,Splice.DSO.DecentralizedSynchronizer,SynchronizerNodeConfig.legacySequencerConfig,Optional LegacySequencerConfig
+splice-dso-governance,0.1.7,0.1.8,2024-09-18,choice added,Splice.DsoRules,DsoRules.DsoRules_MergeValidatorLicense,non-consuming
+splice-dso-governance,0.1.7,0.1.8,2024-09-18,data type added,Splice.DsoRules,DsoRules_MergeValidatorLicense,record
+splice-dso-governance,0.1.7,0.1.8,2024-09-18,data type added,Splice.DsoRules,DsoRules_MergeValidatorLicenseResult,record
+splice-dso-governance,0.1.7,0.1.8,2024-09-18,dependency changed,,splice-amulet,0.1.4 -> 0.1.5
+splice-dso-governance,0.1.7,0.1.8,2024-09-18,dependency changed,,splice-amulet-name-service,0.1.4 -> 0.1.5
+splice-dso-governance,0.1.7,0.1.8,2024-09-18,dependency changed,,splice-wallet-payments,0.1.4 -> 0.1.5
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,choice added,Splice.DsoRules,DsoRules.DsoRules_CreateExternalPartyAmuletRules,non-consuming
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,choice added,Splice.DsoRules,DsoRules.DsoRules_CreateTransferCommandCounter,non-consuming
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireTransferPreapproval,non-consuming
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,data type added,Splice.DsoRules,DsoRules_ExpireTransferPreapproval,record
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,data type added,Splice.DsoRules,DsoRules_CreateTransferCommandCounter,record
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,data type added,Splice.DsoRules,DsoRules_CreateExternalPartyAmuletRules,record
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,data type added,Splice.DsoRules,DsoRules_ExpireTransferPreapprovalResult,enum
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,data type added,Splice.DsoRules,DsoRules_CreateTransferCommandCounterResult,record
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,data type added,Splice.DsoRules,DsoRules_CreateExternalPartyAmuletRulesResult,record
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_CreateExternalPartyAmuletRules,DsoRules_CreateExternalPartyAmuletRules
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_CreateTransferCommandCounter,DsoRules_CreateTransferCommandCounter
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,dependency changed,,splice-amulet,0.1.5 -> 0.1.6
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,dependency changed,,splice-amulet-name-service,0.1.5 -> 0.1.6
+splice-dso-governance,0.1.8,0.1.9,2024-11-06,dependency changed,,splice-wallet-payments,0.1.5 -> 0.1.6
+splice-dso-governance,0.1.9,0.1.10,2025-01-13,dependency changed,,splice-amulet,0.1.6 -> 0.1.7
+splice-dso-governance,0.1.9,0.1.10,2025-01-13,dependency changed,,splice-amulet-name-service,0.1.6 -> 0.1.7
+splice-dso-governance,0.1.9,0.1.10,2025-01-13,dependency changed,,splice-wallet-payments,0.1.6 -> 0.1.7
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,template field added,Splice.DsoRules,VoteRequest.targetEffectiveAt,Optional Time
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,record field added,Splice.DsoRules,DsoRules_SetConfig.baseConfig,Optional DsoRulesConfig
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,record field added,Splice.DsoRules,DsoRules_RequestVote.targetEffectiveAt,Optional Time
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,variant constructor added,Splice.DsoRules,AmuletRules_ActionRequiringConfirmation.CRARC_SetConfig,AmuletRules_SetConfig
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,dependency changed,,splice-amulet,0.1.7 -> 0.1.8
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,dependency changed,,splice-amulet-name-service,0.1.7 -> 0.1.8
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splice-dso-governance,0.1.10,0.1.11,2025-04-10,dependency changed,,splice-wallet-payments,0.1.7 -> 0.1.8
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,choice added,Splice.DsoRules,DsoRules.DsoRules_AmuletRules_ConvertFeaturedAppActivityMarkers,non-consuming
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,data type added,Splice.DsoRules,DsoRules_AmuletRules_ConvertFeaturedAppActivityMarkers,record
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,data type added,Splice.DsoRules,DsoRules_AmuletRules_ConvertFeaturedAppActivityMarkersResult,record
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency changed,,splice-amulet,0.1.8 -> 0.1.9
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency changed,,splice-amulet-name-service,0.1.8 -> 0.1.9
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency changed,,splice-wallet-payments,0.1.8 -> 0.1.9
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,splice-api-featured-app-v1,1.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,splice-api-token-holding-v1,1.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,splice-api-token-metadata-v1,1.0.0
+splice-dso-governance,0.1.11,0.1.12,2025-04-22,dependency added,,splice-api-token-transfer-instruction-v1,1.0.0
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_AmuletRules_ConvertFeaturedAppActivityMarkers.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExpireTransferPreapproval.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_PruneAmuletConfigSchedule.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_MergeSvRewardState.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_MergeMemberTrafficContracts.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExpireStaleConfirmation.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_MiningRound_Close.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_MergeUnclaimedRewards.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ClaimExpiredRewards.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_TerminateSubscription.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExpireSubscription.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExpireAnsEntry.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_CollectEntryRenewalPayment.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_AdvanceOpenMiningRounds.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_LockedAmulet_ExpireAmulet.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_Amulet_Expire.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExpireSvOnboardingConfirmed.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ArchiveSvOnboardingRequest.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExpireSvOnboardingRequest.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_MergeValidatorLicense.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_GarbageCollectAmuletPriceVotes.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_CloseVoteRequest.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ExecuteConfirmedAction.sv,Optional Party
+splice-dso-governance,0.1.12,0.1.13,2025-06-06,record field added,Splice.DsoRules,DsoRules_ArchiveOutdatedElectionRequest.sv,Optional Party
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,template added,Splice.DsoRules,UnallocatedUnclaimedActivityRecord,1 choices
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,choice added,Splice.DsoRules,DsoRules.DsoRules_CreateUnallocatedUnclaimedActivityRecord,non-consuming
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,choice added,Splice.DsoRules,DsoRules.DsoRules_AllocateUnallocatedUnclaimedActivityRecord,non-consuming
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireUnallocatedUnclaimedActivityRecord,non-consuming
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireUnclaimedActivityRecord,non-consuming
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_ExpireUnclaimedActivityRecord,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_ExpireUnallocatedUnclaimedActivityRecord,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_AllocateUnallocatedUnclaimedActivityRecord,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_CreateUnallocatedUnclaimedActivityRecord,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_ExpireUnclaimedActivityRecordResult,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_ExpireUnallocatedUnclaimedActivityRecordResult,enum
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_AllocateUnallocatedUnclaimedActivityRecordResult,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,data type added,Splice.DsoRules,DsoRules_CreateUnallocatedUnclaimedActivityRecordResult,record
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,record field added,Splice.DsoRules,DsoRulesConfig.voteCooldownTime,Optional RelTime
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,record field added,Splice.DsoRules,Vote.optCastAt,Optional Time
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_CreateUnallocatedUnclaimedActivityRecord,DsoRules_CreateUnallocatedUnclaimedActivityRecord
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,dependency changed,,splice-amulet,0.1.9 -> 0.1.10
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,dependency changed,,splice-amulet-name-service,0.1.9 -> 0.1.10
+splice-dso-governance,0.1.13,0.1.14,2025-07-01,dependency changed,,splice-wallet-payments,0.1.9 -> 0.1.10
+splice-dso-governance,0.1.14,0.1.15,2025-07-04,dependency changed,,splice-amulet,0.1.10 -> 0.1.11
+splice-dso-governance,0.1.14,0.1.15,2025-07-04,dependency changed,,splice-amulet-name-service,0.1.10 -> 0.1.11
+splice-dso-governance,0.1.14,0.1.15,2025-07-04,dependency changed,,splice-wallet-payments,0.1.10 -> 0.1.11
+splice-dso-governance,0.1.15,0.1.16,2025-07-22,dependency changed,,splice-amulet,0.1.11 -> 0.1.12
+splice-dso-governance,0.1.15,0.1.16,2025-07-22,dependency changed,,splice-amulet-name-service,0.1.11 -> 0.1.12
+splice-dso-governance,0.1.15,0.1.16,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splice-dso-governance,0.1.15,0.1.16,2025-07-22,dependency changed,,splice-wallet-payments,0.1.11 -> 0.1.12
+splice-dso-governance,0.1.16,0.1.17,2025-07-24,template field added,Splice.DsoBootstrap,DsoBootstrap.initialRound,Optional Int
+splice-dso-governance,0.1.16,0.1.17,2025-07-24,dependency changed,,splice-amulet,0.1.12 -> 0.1.13
+splice-dso-governance,0.1.16,0.1.17,2025-07-24,dependency changed,,splice-amulet-name-service,0.1.12 -> 0.1.13
+splice-dso-governance,0.1.16,0.1.17,2025-07-24,dependency changed,,splice-wallet-payments,0.1.12 -> 0.1.13
+splice-dso-governance,0.1.18,0.1.19,2025-09-16,dependency changed,,splice-amulet,0.1.13 -> 0.1.14
+splice-dso-governance,0.1.18,0.1.19,2025-09-16,dependency changed,,splice-amulet-name-service,0.1.13 -> 0.1.14
+splice-dso-governance,0.1.18,0.1.19,2025-09-16,dependency changed,,splice-wallet-payments,0.1.13 -> 0.1.14
+splice-dso-governance,0.1.19,0.1.20,2025-09-24,dependency changed,,splice-amulet-name-service,0.1.14 -> 0.1.15
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,choice added,Splice.DsoRules,DsoRules.DsoRules_MergeUnclaimedDevelopmentFundCoupons,non-consuming
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireDevelopmentFundCoupon,non-consuming
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,data type added,Splice.DsoRules,DsoRules_ExpireDevelopmentFundCoupon,record
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,data type added,Splice.DsoRules,DsoRules_MergeUnclaimedDevelopmentFundCoupons,record
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,data type added,Splice.DsoRules,DsoRules_ExpireDevelopmentFundCouponResult,record
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,data type added,Splice.DsoRules,DsoRules_MergeUnclaimedDevelopmentFundCouponsResult,record
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,dependency changed,,splice-amulet,0.1.14 -> 0.1.15
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,dependency changed,,splice-amulet-name-service,0.1.15 -> 0.1.16
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splice-dso-governance,0.1.20,0.1.21,2026-01-19,dependency changed,,splice-wallet-payments,0.1.14 -> 0.1.15
+splice-dso-governance,0.1.21,0.1.22,2026-02-09,dependency changed,,splice-amulet,0.1.15 -> 0.1.16
+splice-dso-governance,0.1.21,0.1.22,2026-02-09,dependency changed,,splice-amulet-name-service,0.1.16 -> 0.1.17
+splice-dso-governance,0.1.21,0.1.22,2026-02-09,dependency changed,,splice-wallet-payments,0.1.15 -> 0.1.16
+splice-dso-governance,0.1.21,0.1.22,2026-02-09,dependency added,,splice-api-featured-app-v2,1.0.0
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,template added,Splice.DsoRules,BootstrapExternalPartyConfigStateInstruction,1 choices
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireAmuletAllocations,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_Amulet_ExpireTransferInstructions,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_Amulet_ExpireV2,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_LockedAmulet_ExpireAmuletV2,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_UpdateExternalPartyConfigStates,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_CreateBootstrapExternalPartyConfigStateInstruction,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,choice added,Splice.DsoRules,DsoRules.DsoRules_BootstrapExternalPartyConfigState,non-consuming
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_BootstrapExternalPartyConfigState,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_CreateBootstrapExternalPartyConfigStateInstruction,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_UpdateExternalPartyConfigStates,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_LockedAmulet_ExpireAmuletV2,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_Amulet_ExpireV2,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_Amulet_ExpireTransferInstructions,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_ExpireAmuletAllocations,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_BootstrapExternalPartyConfigStateResult,enum
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_ExpireAmuletAllocationsResult,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_CreateBootstrapExternalPartyConfigStateInstructionResult,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_UpdateExternalPartyConfigStatesResult,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_LockedAmulet_ExpireAmuletV2Result,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_Amulet_ExpireV2Result,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,data type added,Splice.DsoRules,DsoRules_Amulet_ExpireTransferInstructionsResult,record
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_CreateBootstrapExternalPartyConfigStateInstruction,DsoRules_CreateBootstrapExternalPartyConfigStateInstruction
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,dependency changed,,splice-amulet,0.1.16 -> 0.1.17
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,dependency changed,,splice-amulet-name-service,0.1.17 -> 0.1.18
+splice-dso-governance,0.1.22,0.1.23,2026-03-02,dependency changed,,splice-wallet-payments,0.1.16 -> 0.1.17
+splice-dso-governance,0.1.23,0.1.24,,data type added,Splice.DSO.DecentralizedSynchronizer,PhysicalSynchronizerNodeConfig,record
+splice-dso-governance,0.1.23,0.1.24,,data type added,Splice.DSO.DecentralizedSynchronizer,SequencerConnectionConfig,record
+splice-dso-governance,0.1.23,0.1.24,,data type added,Splice.DSO.DecentralizedSynchronizer,SequencerIdentityConfig,record
+splice-dso-governance,0.1.23,0.1.24,,data type added,Splice.DsoRules,LogicalSynchronizerUpgradeSchedule,record
+splice-dso-governance,0.1.23,0.1.24,,record field added,Splice.DSO.DecentralizedSynchronizer,SynchronizerNodeConfig.sequencerIdentity,Optional SequencerIdentityConfig
+splice-dso-governance,0.1.23,0.1.24,,record field added,Splice.DSO.DecentralizedSynchronizer,SynchronizerNodeConfig.physicalSynchronizers,Optional (Map Int PhysicalSynchronizerNodeConfig)
+splice-dso-governance,0.1.23,0.1.24,,record field added,Splice.DsoRules,DsoRulesConfig.nextScheduledLogicalSynchronizerUpgrade,Optional LogicalSynchronizerUpgradeSchedule
+splice-dso-governance,0.1.23,0.1.24,,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-dso-governance,0.1.23,0.1.24,,dependency changed,,splice-amulet,0.1.17 -> 0.1.18
+splice-dso-governance,0.1.23,0.1.24,,dependency changed,,splice-amulet-name-service,0.1.18 -> 0.1.19
+splice-dso-governance,0.1.23,0.1.24,,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splice-dso-governance,0.1.23,0.1.24,,dependency changed,,splice-wallet-payments,0.1.17 -> 0.1.18
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,choice added,Splice.DsoRules,DsoRules.DsoRules_ClaimExpiredRewardsV2,non-consuming
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,choice added,Splice.DsoRules,DsoRules.DsoRules_ProcessRewardsV2_ProcessBatch,non-consuming
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,choice added,Splice.DsoRules,DsoRules.DsoRules_UnhideRewardCouponsV2,non-consuming
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,choice added,Splice.DsoRules,DsoRules.DsoRules_ArchiveDryRunRewardAccountingV2,non-consuming
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_ArchiveDryRunRewardAccountingV2,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_UnhideRewardCouponsV2,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_ProcessRewardsV2_ProcessBatch,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_ClaimExpiredRewardsV2,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_ArchiveDryRunRewardAccountingV2Result,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_UnhideRewardCouponsV2Result,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_ProcessRewardsV2_ProcessBatchResult,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_StartProcessingRewardsV2Result,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,data type added,Splice.DsoRules,DsoRules_ClaimExpiredRewardsV2Result,record
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,variant constructor added,Splice.DsoRules,AmuletRules_ActionRequiringConfirmation.CRARC_StartProcessingRewardsV2,AmuletRules_StartProcessingRewardsV2
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,dependency changed,,splice-amulet,0.1.18 -> 0.1.19
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,dependency changed,,splice-amulet-name-service,0.1.19 -> 0.1.20
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,dependency changed,,splice-wallet-payments,0.1.18 -> 0.1.19
+splice-dso-governance,0.1.24,0.1.25,2026-04-21,dependency added,,splice-api-reward-assignment-v1,1.0.0
+splice-dso-governance,0.1.25,0.1.26,2026-06-15,dependency changed,,splice-amulet,0.1.19 -> 0.1.20
+splice-dso-governance,0.1.25,0.1.26,2026-06-15,dependency changed,,splice-amulet-name-service,0.1.20 -> 0.1.21
+splice-dso-governance,0.1.25,0.1.26,2026-06-15,dependency changed,,splice-wallet-payments,0.1.19 -> 0.1.20
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireAmuletAllocationsV2,non-consuming
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,data type added,Splice.DsoRules,DsoRules_ExpireAmuletAllocationsV2,record
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,data type added,Splice.DsoRules,DsoRules_ExpireAmuletAllocationsV2Result,record
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency changed,,splice-amulet,0.1.20 -> 0.1.21
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency changed,,splice-amulet-name-service,0.1.21 -> 0.1.22
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency changed,,splice-wallet-payments,0.1.20 -> 0.1.21
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-allocation-v2,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-holding-v2,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splice-dso-governance,0.1.26,0.1.27,2026-06-22,dependency added,,splice-token-standard-utils,2.0.0
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,choice added,Splice.DsoRules,DsoRules.DsoRules_UpdateFeaturedAppRight,non-consuming
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,data type added,Splice.DsoRules,DsoRules_UpdateFeaturedAppRight,record
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,data type added,Splice.DsoRules,DsoRules_UpdateFeaturedAppRightResult,record
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,record field added,Splice.DsoRules,DsoRules_GrantFeaturedAppRight.activityWeight,Optional (Numeric 10)
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_UpdateFeaturedAppRight,DsoRules_UpdateFeaturedAppRight
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,dependency changed,,splice-amulet,0.1.21 -> 0.1.22
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,dependency changed,,splice-amulet-name-service,0.1.22 -> 0.1.23
+splice-dso-governance,0.1.27,0.1.28,2026-07-08,dependency changed,,splice-wallet-payments,0.1.21 -> 0.1.22
+splice-dso-governance,0.1.28,0.1.29,2026-08-07,record field added,Splice.DsoRules,DsoRulesConfig.svOperationsSwitchOverTimes,Optional (TextMap Time)
+splice-dso-governance,0.1.28,0.1.29,2026-08-07,dependency changed,,splice-amulet,0.1.22 -> 0.1.23
+splice-dso-governance,0.1.28,0.1.29,2026-08-07,dependency changed,,splice-amulet-name-service,0.1.23 -> 0.1.24
+splice-dso-governance,0.1.28,0.1.29,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splice-dso-governance,0.1.28,0.1.29,2026-08-07,dependency changed,,splice-wallet-payments,0.1.22 -> 0.1.23
+splice-dso-governance,0.1.29,0.1.30,2026-09-17,dependency changed,,splice-amulet,0.1.23 -> 0.1.24
+splice-dso-governance,0.1.29,0.1.30,2026-09-17,dependency changed,,splice-amulet-name-service,0.1.24 -> 0.1.25
+splice-dso-governance,0.1.29,0.1.30,2026-09-17,dependency changed,,splice-wallet-payments,0.1.23 -> 0.1.24
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,template added,Splice.DSO.Instruction,FeaturedAppConfigUpdateInstruction,2 choices
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_CreateFeaturedAppConfigUpdateInstruction,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_ExecuteFeaturedAppConfigUpdateInstruction,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_ExpireFeaturedAppConfigUpdateInstruction,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_GovernanceLock_ConvertProvisionalFeaturedAppLock,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_GovernanceLock_DsoExpire,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_GovernanceLockSubstitution_DsoExpire,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,choice added,Splice.DsoRules,DsoRules.DsoRules_GovernanceLockTransfer_DsoExpire,non-consuming
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DSO.Instruction,FeaturedAppConfigUpdateInstruction_Expire,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DSO.Instruction,FeaturedAppConfigUpdateInstruction_ExpireResult,enum
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLockTransfer_DsoExpire,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLockSubstitution_DsoExpire,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLock_DsoExpire,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLock_ConvertProvisionalFeaturedAppLock,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_ExpireFeaturedAppConfigUpdateInstruction,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_ExecuteFeaturedAppConfigUpdateInstruction,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_CreateFeaturedAppConfigUpdateInstruction,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLockTransfer_DsoExpireResult,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLockSubstitution_DsoExpireResult,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLock_DsoExpireResult,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_GovernanceLock_ConvertProvisionalFeaturedAppLockResult,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_ExpireFeaturedAppConfigUpdateInstructionResult,enum
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_ExecuteFeaturedAppConfigUpdateInstructionResult,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,data type added,Splice.DsoRules,DsoRules_CreateFeaturedAppConfigUpdateInstructionResult,record
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,record field added,Splice.DsoRules,DsoRules_GrantFeaturedAppRight.appKind,Optional FeaturedAppKind
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,record field added,Splice.DsoRules,DsoRules_GrantFeaturedAppRight.opsParties,Optional [Party]
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,variant constructor added,Splice.DsoRules,DsoRules_ActionRequiringConfirmation.SRARC_CreateFeaturedAppConfigUpdateInstruction,DsoRules_CreateFeaturedAppConfigUpdateInstruction
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,dependency changed,,splice-amulet,0.1.24 -> 0.1.25
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,dependency changed,,splice-amulet-name-service,0.1.25 -> 0.1.26
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splice-dso-governance,0.1.30,0.1.31,2026-10-23,dependency changed,,splice-wallet-payments,0.1.24 -> 0.1.25
+splice-test-token-v1,1.0.1,1.0.2,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-test-token-v1,1.0.1,1.0.2,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-test-token-v2,1.0.1,1.0.2,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-test-token-v2,1.0.1,1.0.2,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-token-test-dummy-holding,0.0.1,0.0.2,2025-07-09,template added,Splice.Api.Token.Test.DummyTwoInterfaces,DummyTwoInterfaces,1 choices
+splice-token-test-dummy-holding,0.0.1,0.0.2,2025-07-09,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-token-test-dummy-holding,0.0.1,0.0.2,2025-07-09,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-token-test-dummy-holding,0.0.2,0.0.3,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-dummy-holding,0.0.3,0.0.4,2026-06-25,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-dummy-holding,0.0.5,0.0.6,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-trading-app,1.0.0,1.0.1,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-trading-app,1.0.1,1.0.2,2026-04-21,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-trading-app,1.0.3,1.0.4,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-trading-app-v2,1.0.2,1.0.3,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-token-test-trading-app-v2,1.0.2,1.0.3,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-util,0.1.2,0.1.3,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util,0.1.2,0.1.3,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-util,0.1.2,0.1.3,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-util,0.1.5,0.1.6,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util,0.1.5,0.1.6,2026-04-20,dependency changed,,daml-stdlib,3.3.0.20250502.13767.0 -> 3.4.11
+splice-util,0.1.6,0.1.7,2026-06-25,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util,0.1.6,0.1.7,2026-06-25,dependency changed,,daml-stdlib,3.4.11 -> 3.5.2
+splice-util,0.1.8,0.1.9,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util,0.1.8,0.1.9,2026-10-23,dependency changed,,daml-stdlib,3.5.2 -> 3.5.2
+splice-util-batched-markers,1.0.0,1.0.1,2026-02-12,choice added,Splice.Util.FeaturedApp.BatchedMarkersProxy,BatchedMarkersProxy.BatchedMarkersProxy_CreateMarkersV2,non-consuming
+splice-util-batched-markers,1.0.0,1.0.1,2026-02-12,data type added,Splice.Util.FeaturedApp.BatchedMarkersProxy,BatchedMarkersProxy_CreateMarkersV2,record
+splice-util-batched-markers,1.0.0,1.0.1,2026-02-12,data type added,Splice.Util.FeaturedApp.BatchedMarkersProxy,RewardBatchV2,record
+splice-util-batched-markers,1.0.0,1.0.1,2026-02-12,data type added,Splice.Util.FeaturedApp.BatchedMarkersProxy,BatchedMarkersProxy_CreateMarkersV2Result,record
+splice-util-batched-markers,1.0.0,1.0.1,2026-02-12,dependency added,,splice-api-featured-app-v2,1.0.0
+splice-util-batched-markers,1.0.1,1.0.2,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-batched-markers,1.0.2,1.0.3,2026-06-25,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-batched-markers,1.0.4,1.0.5,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,template added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy,7 choices
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_Allocation_Withdraw,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_AllocationFactory_Allocate,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_TransferInstruction_Withdraw,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_TransferInstruction_Reject,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_TransferInstruction_Accept,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_TransferFactory_Transfer,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,ProxyResult,record
+splice-util-featured-app-proxies,1.0.0,1.1.0,2025-09-22,data type added,Splice.Util.FeaturedApp.WalletUserProxy,ProxyArg,record
+splice-util-featured-app-proxies,1.1.0,1.2.0,2025-10-31,choice added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy.WalletUserProxy_BatchTransfer,non-consuming
+splice-util-featured-app-proxies,1.1.0,1.2.0,2025-10-31,choice added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy.WalletUserProxy_PublicFetch,non-consuming
+splice-util-featured-app-proxies,1.1.0,1.2.0,2025-10-31,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_BatchTransferResult,record
+splice-util-featured-app-proxies,1.1.0,1.2.0,2025-10-31,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_BatchTransfer,record
+splice-util-featured-app-proxies,1.1.0,1.2.0,2025-10-31,data type added,Splice.Util.FeaturedApp.WalletUserProxy,WalletUserProxy_PublicFetch,record
+splice-util-featured-app-proxies,1.1.0,1.2.0,2025-10-31,data type added,Splice.Util.FeaturedApp.WalletUserProxy,TransferFactoryCall,record
+splice-util-featured-app-proxies,1.2.2,1.2.3,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-featured-app-proxies,1.2.3,1.2.4,2026-06-25,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-featured-app-proxies,1.2.4,1.2.5,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-token-standard-wallet,1.0.0,1.0.1,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,template added,Splice.Util.Token.Wallet.BatchingUtilityV2,BatchingUtility,2 choices
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,BatchingUtility_ExecuteBatch,record
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,BatchingUtility_ExecuteBatchResult,record
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,TokenStandardActionResult,variant
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,TokenStandardAction,variant
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,ChoiceCall,record
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,HoldingMap,record
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,data type added,Splice.Util.Token.Wallet.BatchingUtilityV2,ScopedAccount,record
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-allocation-v2,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-holding-v2,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splice-util-token-standard-wallet,1.0.1,1.1.0,2026-04-08,dependency added,,splice-token-standard-utils,2.0.0
+splice-util-token-standard-wallet,1.1.1,1.1.2,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-util-token-standard-wallet,1.1.1,1.1.2,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-validator-lifecycle,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splice-validator-lifecycle,0.1.1,0.1.2,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splice-validator-lifecycle,0.1.2,0.1.3,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-validator-lifecycle,0.1.2,0.1.3,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-validator-lifecycle,0.1.2,0.1.3,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splice-validator-lifecycle,0.1.2,0.1.3,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-validator-lifecycle,0.1.4,0.1.5,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splice-validator-lifecycle,0.1.5,0.1.6,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splice-validator-lifecycle,0.1.6,0.1.7,2026-04-20,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-validator-lifecycle,0.1.6,0.1.7,2026-04-20,dependency changed,,daml-stdlib,3.3.0.20250502.13767.0 -> 3.4.11
+splice-validator-lifecycle,0.1.6,0.1.7,2026-04-20,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splice-validator-lifecycle,0.1.7,0.1.8,2026-06-25,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-validator-lifecycle,0.1.7,0.1.8,2026-06-25,dependency changed,,daml-stdlib,3.4.11 -> 3.5.2
+splice-validator-lifecycle,0.1.7,0.1.8,2026-06-25,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splice-validator-lifecycle,0.1.8,0.1.9,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splice-validator-lifecycle,0.1.9,0.1.10,2026-10-23,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-validator-lifecycle,0.1.9,0.1.10,2026-10-23,dependency changed,,daml-stdlib,3.5.2 -> 3.5.2
+splice-validator-lifecycle,0.1.9,0.1.10,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splice-wallet,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-amulet,0.1.0 -> 0.1.1
+splice-wallet,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-wallet-payments,0.1.0 -> 0.1.1
+splice-wallet,0.1.1,0.1.2,2024-09-18,record field added,Splice.Wallet.Install,WalletAppInstall_ExecuteBatchResult.optEndUserParty,Optional Party
+splice-wallet,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-amulet,0.1.1 -> 0.1.2
+splice-wallet,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-wallet-payments,0.1.1 -> 0.1.2
+splice-wallet,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-amulet,0.1.2 -> 0.1.3
+splice-wallet,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-wallet-payments,0.1.2 -> 0.1.3
+splice-wallet,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-amulet,0.1.3 -> 0.1.4
+splice-wallet,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splice-wallet,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-wallet-payments,0.1.3 -> 0.1.4
+splice-wallet,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-amulet,0.1.4 -> 0.1.5
+splice-wallet,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-wallet-payments,0.1.4 -> 0.1.5
+splice-wallet,0.1.5,0.1.6,2024-11-06,template added,Splice.Wallet.TransferPreapproval,TransferPreapprovalProposal,2 choices
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.Install,WalletAppInstall_TransferPreapprovalProposal_CreateResult,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.Install,AmuletOperation.CO_CreateExternalPartySetupProposal,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.Install,AmuletOperation.CO_AcceptTransferPreapprovalProposal,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.Install,AmuletOperation.CO_RenewTransferPreapproval,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.Install,AmuletOperation.CO_TransferPreapprovalSend,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.TransferPreapproval,TransferPreapprovalProposal_AcceptResult,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,data type added,Splice.Wallet.TransferPreapproval,TransferPreapprovalProposal_Accept,record
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperationOutcome.COO_CreateExternalPartySetupProposal,ContractId ExternalPartySetupProposal
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperationOutcome.COO_AcceptTransferPreapprovalProposal,ContractId TransferPreapproval
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperationOutcome.COO_RenewTransferPreapproval,ContractId TransferPreapproval
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperationOutcome.COO_TransferPreapprovalSend,Optional (ContractId Amulet)
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperation.CO_CreateExternalPartySetupProposal,AmuletOperation.CO_CreateExternalPartySetupProposal
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperation.CO_AcceptTransferPreapprovalProposal,AmuletOperation.CO_AcceptTransferPreapprovalProposal
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperation.CO_RenewTransferPreapproval,AmuletOperation.CO_RenewTransferPreapproval
+splice-wallet,0.1.5,0.1.6,2024-11-06,variant constructor added,Splice.Wallet.Install,AmuletOperation.CO_TransferPreapprovalSend,AmuletOperation.CO_TransferPreapprovalSend
+splice-wallet,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-amulet,0.1.5 -> 0.1.6
+splice-wallet,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-wallet-payments,0.1.5 -> 0.1.6
+splice-wallet,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-amulet,0.1.6 -> 0.1.7
+splice-wallet,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-wallet-payments,0.1.6 -> 0.1.7
+splice-wallet,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-amulet,0.1.7 -> 0.1.8
+splice-wallet,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splice-wallet,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-wallet-payments,0.1.7 -> 0.1.8
+splice-wallet,0.1.8,0.1.9,2025-04-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferFactory_Transfer,non-consuming
+splice-wallet,0.1.8,0.1.9,2025-04-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferInstruction_Accept,non-consuming
+splice-wallet,0.1.8,0.1.9,2025-04-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferInstruction_Reject,non-consuming
+splice-wallet,0.1.8,0.1.9,2025-04-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferInstruction_Withdraw,non-consuming
+splice-wallet,0.1.8,0.1.9,2025-04-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_AllocationFactory_Allocate,non-consuming
+splice-wallet,0.1.8,0.1.9,2025-04-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_Allocation_Withdraw,non-consuming
+splice-wallet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Wallet.Install,WalletAppInstall_Allocation_Withdraw,record
+splice-wallet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Wallet.Install,WalletAppInstall_AllocationFactory_Allocate,record
+splice-wallet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferInstruction_Withdraw,record
+splice-wallet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferInstruction_Reject,record
+splice-wallet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferInstruction_Accept,record
+splice-wallet,0.1.8,0.1.9,2025-04-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferFactory_Transfer,record
+splice-wallet,0.1.8,0.1.9,2025-04-22,record field added,Splice.Wallet.Install,AmuletOperation.CO_TransferPreapprovalSend.description,Optional Text
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-amulet,0.1.8 -> 0.1.9
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-wallet-payments,0.1.8 -> 0.1.9
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-featured-app-v1,1.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-holding-v1,1.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-metadata-v1,1.0.0
+splice-wallet,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-transfer-instruction-v1,1.0.0
+splice-wallet,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-amulet,0.1.9 -> 0.1.10
+splice-wallet,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-wallet-payments,0.1.9 -> 0.1.10
+splice-wallet,0.1.10,0.1.11,2025-07-04,template field added,Splice.Wallet.TransferPreapproval,TransferPreapprovalProposal.expectedDso,Optional Party
+splice-wallet,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-amulet,0.1.10 -> 0.1.11
+splice-wallet,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-wallet-payments,0.1.10 -> 0.1.11
+splice-wallet,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-amulet,0.1.11 -> 0.1.12
+splice-wallet,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splice-wallet,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-wallet-payments,0.1.11 -> 0.1.12
+splice-wallet,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-amulet,0.1.12 -> 0.1.13
+splice-wallet,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-wallet-payments,0.1.12 -> 0.1.13
+splice-wallet,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-amulet,0.1.13 -> 0.1.14
+splice-wallet,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-wallet-payments,0.1.13 -> 0.1.14
+splice-wallet,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-amulet,0.1.14 -> 0.1.15
+splice-wallet,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splice-wallet,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-wallet-payments,0.1.14 -> 0.1.15
+splice-wallet,0.1.15,0.1.16,2026-01-29,template added,Splice.Wallet.MintingDelegation,MintingDelegation,4 choices
+splice-wallet,0.1.15,0.1.16,2026-01-29,template added,Splice.Wallet.MintingDelegation,MintingDelegationProposal,4 choices
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_MintResult,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_WithdrawResult,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_RejectResult,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegationProposal_WithdrawResult,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegationProposal_RejectResult,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegationProposal_AcceptResult,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_Withdraw,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_Reject,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_Mint,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegationProposal_Withdraw,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegationProposal_Reject,record
+splice-wallet,0.1.15,0.1.16,2026-01-29,data type added,Splice.Wallet.MintingDelegation,MintingDelegationProposal_Accept,record
+splice-wallet,0.1.16,0.1.17,2026-02-09,dependency changed,,splice-amulet,0.1.15 -> 0.1.16
+splice-wallet,0.1.16,0.1.17,2026-02-09,dependency changed,,splice-wallet-payments,0.1.15 -> 0.1.16
+splice-wallet,0.1.16,0.1.17,2026-02-09,dependency added,,splice-api-featured-app-v2,1.0.0
+splice-wallet,0.1.17,0.1.18,2026-03-13,dependency changed,,splice-amulet,0.1.16 -> 0.1.17
+splice-wallet,0.1.17,0.1.18,2026-03-13,dependency changed,,splice-wallet-payments,0.1.16 -> 0.1.17
+splice-wallet,0.1.18,0.1.19,2026-03-27,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-wallet,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-amulet,0.1.17 -> 0.1.18
+splice-wallet,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splice-wallet,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-wallet-payments,0.1.17 -> 0.1.18
+splice-wallet,0.1.19,0.1.20,2026-04-21,choice added,Splice.Wallet.MintingDelegation,MintingDelegation.MintingDelegation_AssignAndMint,non-consuming
+splice-wallet,0.1.19,0.1.20,2026-04-21,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_AssignAndMintResult,record
+splice-wallet,0.1.19,0.1.20,2026-04-21,data type added,Splice.Wallet.MintingDelegation,MintingDelegation_AssignAndMint,record
+splice-wallet,0.1.19,0.1.20,2026-04-21,dependency changed,,splice-amulet,0.1.18 -> 0.1.19
+splice-wallet,0.1.19,0.1.20,2026-04-21,dependency changed,,splice-wallet-payments,0.1.18 -> 0.1.19
+splice-wallet,0.1.19,0.1.20,2026-04-21,dependency added,,splice-api-reward-assignment-v1,1.0.0
+splice-wallet,0.1.20,0.1.21,2026-06-15,dependency changed,,splice-amulet,0.1.19 -> 0.1.20
+splice-wallet,0.1.20,0.1.21,2026-06-15,dependency changed,,splice-wallet-payments,0.1.19 -> 0.1.20
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferFactoryV2_Transfer,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferInstructionV2_Accept,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferInstructionV2_Reject,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_TransferInstructionV2_Withdraw,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_AllocationFactoryV2_Allocate,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_AllocationV2_Withdraw,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_AllocationInstructionV2_Accept,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,choice added,Splice.Wallet.Install,WalletAppInstall.WalletAppInstall_AllocationInstructionV2_Withdraw,non-consuming
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_AllocationInstructionV2_Withdraw,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_AllocationInstructionV2_Accept,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_AllocationV2_Withdraw,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_AllocationFactoryV2_Allocate,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferInstructionV2_Withdraw,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferInstructionV2_Reject,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferInstructionV2_Accept,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,data type added,Splice.Wallet.Install,WalletAppInstall_TransferFactoryV2_Transfer,record
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-amulet,0.1.20 -> 0.1.21
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-wallet-payments,0.1.20 -> 0.1.21
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-v2,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-holding-v2,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splice-wallet,0.1.21,0.1.22,2026-06-22,dependency added,,splice-token-standard-utils,2.0.0
+splice-wallet,0.1.22,0.1.23,2026-07-08,dependency changed,,splice-amulet,0.1.21 -> 0.1.22
+splice-wallet,0.1.22,0.1.23,2026-07-08,dependency changed,,splice-wallet-payments,0.1.21 -> 0.1.22
+splice-wallet,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-amulet,0.1.22 -> 0.1.23
+splice-wallet,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splice-wallet,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-wallet-payments,0.1.22 -> 0.1.23
+splice-wallet,0.1.24,0.1.25,2026-09-17,dependency changed,,splice-amulet,0.1.23 -> 0.1.24
+splice-wallet,0.1.24,0.1.25,2026-09-17,dependency changed,,splice-wallet-payments,0.1.23 -> 0.1.24
+splice-wallet,0.1.25,0.1.26,2026-10-23,record field added,Splice.Wallet.Install,WalletAppInstall_FeaturedAppRights_SelfGrant.activityWeight,Optional (Numeric 10)
+splice-wallet,0.1.25,0.1.26,2026-10-23,record field added,Splice.Wallet.Install,WalletAppInstall_FeaturedAppRights_SelfGrant.appKind,Optional FeaturedAppKind
+splice-wallet,0.1.25,0.1.26,2026-10-23,record field added,Splice.Wallet.Install,WalletAppInstall_FeaturedAppRights_SelfGrant.opsParties,Optional [Party]
+splice-wallet,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-amulet,0.1.24 -> 0.1.25
+splice-wallet,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-wallet,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splice-wallet,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-wallet-payments,0.1.24 -> 0.1.25
+splice-wallet-payments,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-amulet,0.1.0 -> 0.1.1
+splice-wallet-payments,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-amulet,0.1.1 -> 0.1.2
+splice-wallet-payments,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-amulet,0.1.2 -> 0.1.3
+splice-wallet-payments,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-amulet,0.1.3 -> 0.1.4
+splice-wallet-payments,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splice-wallet-payments,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-amulet,0.1.4 -> 0.1.5
+splice-wallet-payments,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-amulet,0.1.5 -> 0.1.6
+splice-wallet-payments,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-amulet,0.1.6 -> 0.1.7
+splice-wallet-payments,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-amulet,0.1.7 -> 0.1.8
+splice-wallet-payments,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-amulet,0.1.8 -> 0.1.9
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-featured-app-v1,1.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-v1,1.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-holding-v1,1.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-metadata-v1,1.0.0
+splice-wallet-payments,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-transfer-instruction-v1,1.0.0
+splice-wallet-payments,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-amulet,0.1.9 -> 0.1.10
+splice-wallet-payments,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-amulet,0.1.10 -> 0.1.11
+splice-wallet-payments,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-amulet,0.1.11 -> 0.1.12
+splice-wallet-payments,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splice-wallet-payments,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-amulet,0.1.12 -> 0.1.13
+splice-wallet-payments,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-amulet,0.1.13 -> 0.1.14
+splice-wallet-payments,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-amulet,0.1.14 -> 0.1.15
+splice-wallet-payments,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splice-wallet-payments,0.1.15,0.1.16,2026-02-09,dependency changed,,splice-amulet,0.1.15 -> 0.1.16
+splice-wallet-payments,0.1.15,0.1.16,2026-02-09,dependency added,,splice-api-featured-app-v2,1.0.0
+splice-wallet-payments,0.1.16,0.1.17,2026-03-13,dependency changed,,splice-amulet,0.1.16 -> 0.1.17
+splice-wallet-payments,0.1.17,0.1.18,2026-03-27,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splice-wallet-payments,0.1.17,0.1.18,2026-03-27,dependency changed,,splice-amulet,0.1.17 -> 0.1.18
+splice-wallet-payments,0.1.17,0.1.18,2026-03-27,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splice-wallet-payments,0.1.18,0.1.19,2026-04-21,dependency changed,,splice-amulet,0.1.18 -> 0.1.19
+splice-wallet-payments,0.1.18,0.1.19,2026-04-21,dependency added,,splice-api-reward-assignment-v1,1.0.0
+splice-wallet-payments,0.1.19,0.1.20,2026-06-15,dependency changed,,splice-amulet,0.1.19 -> 0.1.20
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency changed,,splice-amulet,0.1.20 -> 0.1.21
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-allocation-v2,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-holding-v2,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splice-wallet-payments,0.1.20,0.1.21,2026-06-22,dependency added,,splice-token-standard-utils,2.0.0
+splice-wallet-payments,0.1.21,0.1.22,2026-07-08,dependency changed,,splice-amulet,0.1.21 -> 0.1.22
+splice-wallet-payments,0.1.22,0.1.23,2026-08-07,dependency changed,,splice-amulet,0.1.22 -> 0.1.23
+splice-wallet-payments,0.1.22,0.1.23,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splice-wallet-payments,0.1.23,0.1.24,2026-09-17,dependency changed,,splice-amulet,0.1.23 -> 0.1.24
+splice-wallet-payments,0.1.24,0.1.25,2026-10-23,dependency changed,,splice-amulet,0.1.24 -> 0.1.25
+splice-wallet-payments,0.1.24,0.1.25,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splice-wallet-payments,0.1.24,0.1.25,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splitwell,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-amulet,0.1.0 -> 0.1.1
+splitwell,0.1.0,0.1.1,2024-09-18,dependency changed,,splice-wallet-payments,0.1.0 -> 0.1.1
+splitwell,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-amulet,0.1.1 -> 0.1.2
+splitwell,0.1.1,0.1.2,2024-09-18,dependency changed,,splice-wallet-payments,0.1.1 -> 0.1.2
+splitwell,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-amulet,0.1.2 -> 0.1.3
+splitwell,0.1.2,0.1.3,2024-09-18,dependency changed,,splice-wallet-payments,0.1.2 -> 0.1.3
+splitwell,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-amulet,0.1.3 -> 0.1.4
+splitwell,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-util,0.1.0 -> 0.1.1
+splitwell,0.1.3,0.1.4,2024-09-18,dependency changed,,splice-wallet-payments,0.1.3 -> 0.1.4
+splitwell,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-amulet,0.1.4 -> 0.1.5
+splitwell,0.1.4,0.1.5,2024-09-18,dependency changed,,splice-wallet-payments,0.1.4 -> 0.1.5
+splitwell,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-amulet,0.1.5 -> 0.1.6
+splitwell,0.1.5,0.1.6,2024-11-06,dependency changed,,splice-wallet-payments,0.1.5 -> 0.1.6
+splitwell,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-amulet,0.1.6 -> 0.1.7
+splitwell,0.1.6,0.1.7,2025-01-13,dependency changed,,splice-wallet-payments,0.1.6 -> 0.1.7
+splitwell,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-amulet,0.1.7 -> 0.1.8
+splitwell,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-util,0.1.1 -> 0.1.2
+splitwell,0.1.7,0.1.8,2025-04-10,dependency changed,,splice-wallet-payments,0.1.7 -> 0.1.8
+splitwell,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency changed,,daml-stdlib,3.0.0.20240318.12913.0 -> 3.3.0.20250502.13767.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-amulet,0.1.8 -> 0.1.9
+splitwell,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-util,0.1.2 -> 0.1.3
+splitwell,0.1.8,0.1.9,2025-04-22,dependency changed,,splice-wallet-payments,0.1.8 -> 0.1.9
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,daml-stdlib-DA-Internal-Fail-Types,1.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-featured-app-v1,1.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-instruction-v1,1.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-allocation-v1,1.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-holding-v1,1.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-metadata-v1,1.0.0
+splitwell,0.1.8,0.1.9,2025-04-22,dependency added,,splice-api-token-transfer-instruction-v1,1.0.0
+splitwell,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-amulet,0.1.9 -> 0.1.10
+splitwell,0.1.9,0.1.10,2025-07-01,dependency changed,,splice-wallet-payments,0.1.9 -> 0.1.10
+splitwell,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-amulet,0.1.10 -> 0.1.11
+splitwell,0.1.10,0.1.11,2025-07-04,dependency changed,,splice-wallet-payments,0.1.10 -> 0.1.11
+splitwell,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-amulet,0.1.11 -> 0.1.12
+splitwell,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-util,0.1.3 -> 0.1.4
+splitwell,0.1.11,0.1.12,2025-07-22,dependency changed,,splice-wallet-payments,0.1.11 -> 0.1.12
+splitwell,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-amulet,0.1.12 -> 0.1.13
+splitwell,0.1.12,0.1.13,2025-07-24,dependency changed,,splice-wallet-payments,0.1.12 -> 0.1.13
+splitwell,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-amulet,0.1.13 -> 0.1.14
+splitwell,0.1.13,0.1.14,2025-09-16,dependency changed,,splice-wallet-payments,0.1.13 -> 0.1.14
+splitwell,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-amulet,0.1.14 -> 0.1.15
+splitwell,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-util,0.1.4 -> 0.1.5
+splitwell,0.1.14,0.1.15,2026-01-19,dependency changed,,splice-wallet-payments,0.1.14 -> 0.1.15
+splitwell,0.1.16,0.1.17,2026-02-09,dependency changed,,splice-amulet,0.1.15 -> 0.1.16
+splitwell,0.1.16,0.1.17,2026-02-09,dependency changed,,splice-wallet-payments,0.1.15 -> 0.1.16
+splitwell,0.1.16,0.1.17,2026-02-09,dependency added,,splice-api-featured-app-v2,1.0.0
+splitwell,0.1.17,0.1.18,2026-03-13,dependency changed,,splice-amulet,0.1.16 -> 0.1.17
+splitwell,0.1.17,0.1.18,2026-03-13,dependency changed,,splice-wallet-payments,0.1.16 -> 0.1.17
+splitwell,0.1.18,0.1.19,2026-03-27,dependency changed,,daml-prim,0.0.0 -> 0.0.0
+splitwell,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-amulet,0.1.17 -> 0.1.18
+splitwell,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-util,0.1.5 -> 0.1.6
+splitwell,0.1.18,0.1.19,2026-03-27,dependency changed,,splice-wallet-payments,0.1.17 -> 0.1.18
+splitwell,0.1.19,0.1.20,2026-04-21,dependency changed,,splice-amulet,0.1.18 -> 0.1.19
+splitwell,0.1.19,0.1.20,2026-04-21,dependency changed,,splice-wallet-payments,0.1.18 -> 0.1.19
+splitwell,0.1.19,0.1.20,2026-04-21,dependency added,,splice-api-reward-assignment-v1,1.0.0
+splitwell,0.1.20,0.1.21,2026-06-15,dependency changed,,splice-amulet,0.1.19 -> 0.1.20
+splitwell,0.1.20,0.1.21,2026-06-15,dependency changed,,splice-wallet-payments,0.1.19 -> 0.1.20
+splitwell,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-amulet,0.1.20 -> 0.1.21
+splitwell,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-util,0.1.6 -> 0.1.7
+splitwell,0.1.21,0.1.22,2026-06-22,dependency changed,,splice-wallet-payments,0.1.20 -> 0.1.21
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-instruction-v2,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-request-v1,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-request-v2,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-allocation-v2,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-holding-v2,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-transfer-events-v2,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-api-token-transfer-instruction-v2,1.0.0
+splitwell,0.1.21,0.1.22,2026-06-22,dependency added,,splice-token-standard-utils,2.0.0
+splitwell,0.1.22,0.1.23,2026-07-08,dependency changed,,splice-amulet,0.1.21 -> 0.1.22
+splitwell,0.1.22,0.1.23,2026-07-08,dependency changed,,splice-wallet-payments,0.1.21 -> 0.1.22
+splitwell,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-amulet,0.1.22 -> 0.1.23
+splitwell,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-util,0.1.7 -> 0.1.8
+splitwell,0.1.23,0.1.24,2026-08-07,dependency changed,,splice-wallet-payments,0.1.22 -> 0.1.23
+splitwell,0.1.24,0.1.25,2026-09-17,dependency changed,,splice-amulet,0.1.23 -> 0.1.24
+splitwell,0.1.24,0.1.25,2026-09-17,dependency changed,,splice-wallet-payments,0.1.23 -> 0.1.24
+splitwell,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-amulet,0.1.24 -> 0.1.25
+splitwell,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-token-standard-utils,2.0.0 -> 2.0.1
+splitwell,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-util,0.1.8 -> 0.1.9
+splitwell,0.1.25,0.1.26,2026-10-23,dependency changed,,splice-wallet-payments,0.1.24 -> 0.1.25

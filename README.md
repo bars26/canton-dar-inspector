@@ -32,6 +32,10 @@ npm run gen        # regenerate src/gen/lf.js after changing proto/
 
 A `.dar` is a zip. Each `.dalf` inside is a protobuf `Archive` whose `payload` bytes are an `ArchivePayload`; the package ID is the SHA-256 of those payload bytes. The decoder (`src/decoder.js`) uses static protobufjs decoders generated from the official Daml-LF schema (`src/gen/lf.js`, built by `scripts/gen-proto.mjs`). Expression bodies are retyped as raw bytes before generation, which keeps large packages fast and avoids deep recursion. Because nothing is generated at runtime, the site runs under a strict Content-Security-Policy with no `eval` (see `vercel.json`).
 
+## Research
+
+[`research/`](research/) holds a dataset of every Splice package version (246 DARs, 212 upgrade pairs) built with this decoder, plus the scripts to rebuild it.
+
 ## License
 
 Apache-2.0. See `NOTICE` for third-party schema and sample attributions. Not affiliated with Digital Asset or the Canton Foundation.
