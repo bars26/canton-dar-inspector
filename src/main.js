@@ -3,6 +3,9 @@ import known from "./known-packages.json";
 import { createDecoder, decodeDar, decodeDalf } from "./decoder.js";
 import { diffDars } from "./diff.js";
 
+const knownCount = document.getElementById("known-count");
+if (knownCount) knownCount.textContent = String(Object.keys(known).length);
+
 const dec = createDecoder();
 const $ = (s) => document.querySelector(s);
 const out = $("#out");

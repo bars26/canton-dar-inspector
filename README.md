@@ -25,7 +25,7 @@ npm run build
 npm run gen        # regenerate src/gen/lf.js after changing proto/
 ```
 
-`node scripts/known.mjs <dir-of-dars>` regenerates `src/known-packages.json` (currently 283 IDs from all 246 DARs in `canton-network/splice/daml/dars`).
+`node scripts/known.mjs <dir-of-dars>` adds the package IDs of every DAR in a folder to `src/known-packages.json` (pass `--fresh` to rebuild it from that folder only). A weekly GitHub Action ([`refresh-known.yml`](.github/workflows/refresh-known.yml)) runs it against `canton-network/splice/daml/dars` and commits any new official IDs, which redeploys the site.
 `node scripts/diff.mjs --all <dir-of-dars>` diffs every consecutive version pair and prints any upgrade risks.
 
 ## How it works
@@ -34,7 +34,9 @@ A `.dar` is a zip. Each `.dalf` inside is a protobuf `Archive` whose `payload` b
 
 ## Research
 
-[`research/`](research/) holds a dataset of every Splice package version (246 DARs, 212 upgrade pairs) built with this decoder, plus the scripts to rebuild it.
+Article: [212 upgrades, nothing removed: what two years of Canton Coin’s Daml code show](https://medium.com/@eylulbaris/212-upgrades-nothing-removed-what-two-years-of-canton-coins-daml-code-show-0c1302a49482).
+
+[`research/`](research/) holds its dataset: every Splice package version (246 DARs, 212 upgrade pairs) built with this decoder, plus the scripts to rebuild it.
 
 ## License
 

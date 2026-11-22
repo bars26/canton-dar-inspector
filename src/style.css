@@ -181,6 +181,9 @@ footer { color: var(--muted); font-size: 0.82rem; padding-top: 12px; padding-bot
 .who > div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
 .who h3 { font-size: 0.95rem; margin-bottom: 4px; }
 .who p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.research { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 26px; }
+.research p { margin: 0 0 8px; font-size: 0.92rem; }
+.research p:last-child { margin: 0; }
 .glossary { margin: 0; display: grid; gap: 2px; }
 .glossary > div { padding: 10px 12px; border-radius: 10px; scroll-margin-top: 16px; transition: background .3s; }
 .glossary > div:target { background: var(--accent-soft); }
